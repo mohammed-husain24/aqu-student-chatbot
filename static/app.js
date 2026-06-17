@@ -1,90 +1,113 @@
-// ============ THEME ============
-const themeBtn = document.getElementById('themeToggle');
-const THEME_KEY = 'aq_theme';
+const themeBtn = document.getElementById("themeToggle");
+const THEME_KEY = "ilya_theme";
 
 function setTheme(mode) {
-  document.documentElement.setAttribute('data-theme', mode);
+  document.documentElement.setAttribute("data-theme", mode);
   localStorage.setItem(THEME_KEY, mode);
-  if (themeBtn) themeBtn.textContent = mode === 'dark' ? '🌞' : '🌓';
+  if (themeBtn) themeBtn.textContent = mode === "dark" ? "Light" : "Dark";
 }
 
-setTheme(localStorage.getItem(THEME_KEY) || 'light');
+setTheme(localStorage.getItem(THEME_KEY) || "light");
 
 if (themeBtn) {
-  themeBtn.addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme') || 'light';
-    setTheme(current === 'dark' ? 'light' : 'dark');
+  themeBtn.addEventListener("click", () => {
+    const current = document.documentElement.getAttribute("data-theme") || "light";
+    setTheme(current === "dark" ? "light" : "dark");
   });
 }
 
-// ============ CHAT ELEMENTS ============
-const chat    = document.getElementById('chat');
-const form    = document.getElementById('askForm');
-const ta      = document.getElementById('q');
-const sendBtn = document.getElementById('sendBtn');
-const chips   = document.getElementById('quickChips');
+const body = document.body;
+const chat = document.getElementById("chat");
+const form = document.getElementById("askForm");
+const textarea = document.getElementById("q");
+const sendBtn = document.getElementById("sendBtn");
+const chips = document.getElementById("quickChips");
+const pageLang = document.documentElement.lang || "en";
+const sourcesLabel = body?.dataset.sourcesLabel || "Sources";
+const confidenceLabel = body?.dataset.confidenceLabel || "Confidence";
 
-// ============ HELPERS ============
-function autoresize() {
-  if (!ta) return;
-  ta.style.height = 'auto';
-  ta.style.height = Math.min(200, ta.scrollHeight) + 'px';
+function localizedText(english, arabic) {
+  return pageLang === "ar" ? arabic : english;
+}
+
+function autoResize() {
+  if (!textarea) return;
+  textarea.style.height = "auto";
+  textarea.style.height = Math.min(180, textarea.scrollHeight) + "px";
 }
 
 function scrollBottom() {
   if (!chat) return;
-  chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' });
+  chat.scrollTo({ top: chat.scrollHeight, behavior: "smooth" });
 }
 
 function renderSources(sources) {
   if (!Array.isArray(sources) || sources.length === 0) return null;
 
-  const wrap = document.createElement('div');
-  wrap.className = 'sources';
+  const wrapper = document.createElement("div");
+  wrapper.className = "sources";
 
-  const label = document.createElement('span');
-  label.textContent = 'Sources: ';
-  wrap.appendChild(label);
+  const label = document.createElement("span");
+  label.className = "sources-label";
+  label.textContent = `${sourcesLabel}:`;
+  wrapper.appendChild(label);
 
-  sources.forEach((s, i) => {
-    const a = document.createElement('a');
-    a.href = s.href;
-    a.target = '_blank';
-    a.rel = 'noopener';
-    a.textContent = s.label;
-    wrap.appendChild(a);
+  sources.forEach((source, index) => {
+    const link = document.createElement("a");
+    link.href = source.href;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = source.label;
+    wrapper.appendChild(link);
 
-    if (i !== sources.length - 1) {
-      const sep = document.createElement('span');
-      sep.textContent = ' • ';
-      wrap.appendChild(sep);
+    if (index !== sources.length - 1) {
+      const sep = document.createElement("span");
+      sep.className = "sep";
+      sep.textContent = "•";
+      wrapper.appendChild(sep);
     }
   });
 
-  return wrap;
+  return wrapper;
 }
 
-function addRow(role, text, sources = []) {
+function renderConfidence(confidence) {
+  if (!confidence) return null;
+  const pill = document.createElement("span");
+  pill.className = `confidence-pill ${confidence}`;
+  pill.textContent = `${confidenceLabel}: ${confidence}`;
+  return pill;
+}
+
+function addRow(role, text, sources = [], confidence = "") {
   if (!chat) return;
 
-  const row = document.createElement('div');
+  const row = document.createElement("div");
   row.className = `row ${role}`;
 
-  const avatar = document.createElement('div');
+  const avatar = document.createElement("div");
   avatar.className = `avatar ${role}`;
-  avatar.textContent = role === 'user' ? 'U' : 'AQ';
+  avatar.textContent = role === "user" ? "U" : "IY";
 
-  const bubble = document.createElement('div');
+  const bubble = document.createElement("div");
   bubble.className = `bubble ${role}`;
-  bubble.textContent = text;
 
-  // add sources only for bot
-  if (role === 'bot') {
-    const src = renderSources(sources);
-    if (src) {
-      bubble.appendChild(document.createElement('br'));
-      bubble.appendChild(src);
-    }
+  const message = document.createElement("div");
+  message.className = "message-text";
+  message.textContent = text;
+  bubble.appendChild(message);
+
+  if (role === "assistant" && confidence) {
+    const meta = document.createElement("div");
+    meta.className = "meta-row";
+    const confidenceEl = renderConfidence(confidence);
+    if (confidenceEl) meta.appendChild(confidenceEl);
+    bubble.appendChild(meta);
+  }
+
+  if (role === "assistant") {
+    const sourceEl = renderSources(sources);
+    if (sourceEl) bubble.appendChild(sourceEl);
   }
 
   row.appendChild(avatar);
@@ -93,81 +116,68 @@ function addRow(role, text, sources = []) {
   scrollBottom();
 }
 
-autoresize();
-scrollBottom();
-
-// ============ CORE: sendQuestion ============
-async function sendQuestion(q) {
-  const text = (q || '').trim();
+async function sendQuestion(question) {
+  const text = (question || "").trim();
   if (!text) return;
 
-  addRow('user', text);
-
-  if (ta) {
-    ta.value = '';
-    autoresize();
+  addRow("user", text);
+  if (textarea) {
+    textarea.value = "";
+    autoResize();
   }
   if (sendBtn) sendBtn.disabled = true;
 
-  // typing indicator
-  const typing = document.createElement('div');
-  typing.className = 'row bot';
-  typing.innerHTML = `<div class="avatar bot">AQ</div><div class="bubble bot">…</div>`;
-  chat.appendChild(typing);
+  const typingRow = document.createElement("div");
+  typingRow.className = "row assistant";
+  typingRow.innerHTML = `<div class="avatar assistant">IY</div><div class="bubble assistant"><div class="message-text">${localizedText("Ilya is thinking...", "إيلياء يفكر...")}</div></div>`;
+  chat.appendChild(typingRow);
   scrollBottom();
 
   try {
-    const res = await fetch('/api/ask', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ question: text }),
+    const response = await fetch("/api/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question: text, language: pageLang }),
     });
 
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-
-    const data = await res.json();
-    console.log('API response:', data);
-
-    typing.remove();
-
-    const botText =
-      data.answer ||
-      data.reply ||
-      data.message ||
-      (typeof data === 'string' ? data : null) ||
-      'No reply from server.';
-
-    addRow('bot', botText, data.sources || []);
-  } catch (err) {
-    console.error('sendQuestion error:', err);
-    typing.remove();
-    addRow('bot', '⚠️ Error reaching server. Trying again using classic submit…');
-
-    if (form && ta) {
-      ta.value = text;
-      form.submit();
-    }
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    typingRow.remove();
+    addRow("assistant", data.answer || localizedText("No answer returned.", "لم تعد أي إجابة."), data.sources || [], data.confidence || "");
+  } catch (error) {
+    typingRow.remove();
+    addRow(
+      "assistant",
+      localizedText(
+        "I couldn't reach the server cleanly. Please try again.",
+        "تعذر الوصول إلى الخادم بشكل سليم. حاول مرة أخرى."
+      ),
+      [],
+      "low"
+    );
   } finally {
     if (sendBtn) sendBtn.disabled = false;
   }
 }
 
-window.sendQuestion = sendQuestion;
-
-// ============ FORM SUBMIT ============
 if (form) {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    sendQuestion(ta ? ta.value : '');
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    sendQuestion(textarea ? textarea.value : "");
   });
 }
 
-// ============ QUICK CHIPS ============
 if (chips) {
-  chips.addEventListener('click', (e) => {
-    const btn = e.target.closest('button[data-q]');
-    if (!btn) return;
-    const q = btn.getAttribute('data-q') || '';
-    sendQuestion(q);
+  chips.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-q]");
+    if (!button) return;
+    sendQuestion(button.getAttribute("data-q") || "");
   });
 }
+
+if (textarea) {
+  textarea.addEventListener("input", autoResize);
+  autoResize();
+}
+
+scrollBottom();

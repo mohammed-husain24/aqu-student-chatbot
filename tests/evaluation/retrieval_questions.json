@@ -1,0 +1,974 @@
+[
+  {
+    "id": "en_admissions_001",
+    "language": "en",
+    "category": "admissions",
+    "question": "How do admissions work at Al-Quds University?",
+    "expected_keywords": ["admission", "application", "accepted certificates"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_admissions_002",
+    "language": "en",
+    "category": "admissions",
+    "question": "Can I apply if I just finished Tawjihi?",
+    "expected_keywords": ["Tawjihi", "accepted certificates", "high school"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_admissions_003",
+    "language": "en",
+    "category": "admissions",
+    "question": "Where can I find the admission rules for new students?",
+    "expected_keywords": ["admission", "accepted certificates", "conditions"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_admissions_004",
+    "language": "ar",
+    "category": "admissions",
+    "question": "كيف بقدر أقدم لجامعة القدس؟",
+    "expected_keywords": ["القبول", "طلب الالتحاق", "توجيهي"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_admissions_005",
+    "language": "ar",
+    "category": "admissions",
+    "question": "شو شروط القبول للطلاب الجدد؟",
+    "expected_keywords": ["شروط القبول", "الثانوية العامة", "الشهادات المقبولة"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_admissions_006",
+    "language": "ar",
+    "category": "admissions",
+    "question": "وين معلومات القبول والتسجيل؟",
+    "expected_keywords": ["القبول", "التسجيل", "إجراءات"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_bachelor_programs_001",
+    "language": "en",
+    "category": "bachelor_programs",
+    "question": "What bachelor's programs are offered?",
+    "expected_keywords": ["bachelor", "offered programs", "faculty"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_bachelor_programs_002",
+    "language": "en",
+    "category": "bachelor_programs",
+    "question": "Show me undergraduate majors at Al-Quds University.",
+    "expected_keywords": ["program", "specialization", "faculty"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_bachelor_programs_003",
+    "language": "en",
+    "category": "bachelor_programs",
+    "question": "Does the university offer computer science as a bachelor program?",
+    "expected_keywords": ["Computer Science", "minimum", "Scientific"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_bachelor_programs_004",
+    "language": "ar",
+    "category": "bachelor_programs",
+    "question": "شو تخصصات البكالوريوس الموجودة؟",
+    "expected_keywords": ["بكالوريوس", "البرامج المطروحة", "كلية"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_bachelor_programs_005",
+    "language": "ar",
+    "category": "bachelor_programs",
+    "question": "هل في بكالوريوس علم حاسوب؟",
+    "expected_keywords": ["علم الحاسوب", "الحد الأدنى", "العلمي"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_bachelor_programs_006",
+    "language": "ar",
+    "category": "bachelor_programs",
+    "question": "اعطيني برامج البكالوريوس في الجامعة.",
+    "expected_keywords": ["البرامج", "البكالوريوس", "التخصص"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_diploma_programs_001",
+    "language": "en",
+    "category": "diploma_programs",
+    "question": "What diploma programs can I apply for?",
+    "expected_keywords": ["diploma", "Al-Quds Professional College", "Emergency"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_diploma_programs_002",
+    "language": "en",
+    "category": "diploma_programs",
+    "question": "Does Al-Quds have professional college diploma options?",
+    "expected_keywords": ["Professional College", "diploma", "minimum"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_diploma_programs_003",
+    "language": "en",
+    "category": "diploma_programs",
+    "question": "Is emergency medical technician available as a diploma?",
+    "expected_keywords": ["Emergency", "Paramedic", "diploma"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_diploma_programs_004",
+    "language": "ar",
+    "category": "diploma_programs",
+    "question": "شو برامج الدبلوم المتاحة؟",
+    "expected_keywords": ["الدبلوم", "كلية القدس المهنية", "فني"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_diploma_programs_005",
+    "language": "ar",
+    "category": "diploma_programs",
+    "question": "هل في دبلوم إسعاف وطوارئ؟",
+    "expected_keywords": ["الإسعاف والطوارئ", "الدبلوم", "الحد الأدنى"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_diploma_programs_006",
+    "language": "ar",
+    "category": "diploma_programs",
+    "question": "بدي أعرف تخصصات كلية القدس المهنية.",
+    "expected_keywords": ["كلية القدس المهنية", "الدبلوم", "تخصصات"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_tawjihi_score_eligibility_001",
+    "language": "en",
+    "category": "tawjihi_score_eligibility",
+    "question": "I got 85 in Tawjihi scientific stream, what can I study?",
+    "expected_keywords": ["minimum", "Scientific", "85"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_tawjihi_score_eligibility_002",
+    "language": "en",
+    "category": "tawjihi_score_eligibility",
+    "question": "Can I study engineering with a 75 Tawjihi average?",
+    "expected_keywords": ["Engineering", "minimum", "75"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_tawjihi_score_eligibility_003",
+    "language": "en",
+    "category": "tawjihi_score_eligibility",
+    "question": "What majors accept literary stream students with 75?",
+    "expected_keywords": ["Literary", "75", "minimum"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_tawjihi_score_eligibility_004",
+    "language": "ar",
+    "category": "tawjihi_score_eligibility",
+    "question": "جبت 85 علمي شو بقدر أدرس؟",
+    "expected_keywords": ["85", "العلمي", "الحد الأدنى"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_tawjihi_score_eligibility_005",
+    "language": "ar",
+    "category": "tawjihi_score_eligibility",
+    "question": "معدلي 75 أدبي، شو التخصصات المناسبة؟",
+    "expected_keywords": ["75", "الأدبي", "الحد الأدنى"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_tawjihi_score_eligibility_006",
+    "language": "ar",
+    "category": "tawjihi_score_eligibility",
+    "question": "هل معدلي بكفي للهندسة؟",
+    "expected_keywords": ["الهندسة", "الحد الأدنى", "العلمي"],
+    "expected_source_category": "admissions_catalog",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_accepted_certificates_001",
+    "language": "en",
+    "category": "accepted_certificates",
+    "question": "Which high school certificates does Al-Quds accept?",
+    "expected_keywords": ["Accepted Certificates", "high school", "Tawjihi"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_accepted_certificates_002",
+    "language": "en",
+    "category": "accepted_certificates",
+    "question": "Do you accept Bagrut certificates?",
+    "expected_keywords": ["Bagrut", "certificate", "accepted"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_accepted_certificates_003",
+    "language": "en",
+    "category": "accepted_certificates",
+    "question": "Can international certificates be used for admission?",
+    "expected_keywords": ["certificate", "equivalency", "Ministry"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_accepted_certificates_004",
+    "language": "ar",
+    "category": "accepted_certificates",
+    "question": "شو الشهادات المقبولة للقبول؟",
+    "expected_keywords": ["الشهادات المقبولة", "الثانوية العامة", "توجيهي"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_accepted_certificates_005",
+    "language": "ar",
+    "category": "accepted_certificates",
+    "question": "هل شهادة البجروت مقبولة؟",
+    "expected_keywords": ["البجروت", "شهادة", "قبول"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_accepted_certificates_006",
+    "language": "ar",
+    "category": "accepted_certificates",
+    "question": "أنا معي شهادة من خارج فلسطين، شو المطلوب؟",
+    "expected_keywords": ["معادلة", "وزارة التربية", "الشهادة"],
+    "expected_source_category": "admissions_policy",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_registration_procedures_001",
+    "language": "en",
+    "category": "registration_procedures",
+    "question": "How do I register after I am accepted?",
+    "expected_keywords": ["registration", "enrollment", "application"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_registration_procedures_002",
+    "language": "en",
+    "category": "registration_procedures",
+    "question": "Where can I find registration forms?",
+    "expected_keywords": ["registration forms", "form", "students"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_registration_procedures_003",
+    "language": "en",
+    "category": "registration_procedures",
+    "question": "What are the steps for electronic enrollment?",
+    "expected_keywords": ["electronic", "enrollment", "registration"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_registration_procedures_004",
+    "language": "ar",
+    "category": "registration_procedures",
+    "question": "كيف بسجل بعد القبول؟",
+    "expected_keywords": ["التسجيل", "القبول", "إجراءات"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_registration_procedures_005",
+    "language": "ar",
+    "category": "registration_procedures",
+    "question": "وين نماذج التسجيل؟",
+    "expected_keywords": ["نماذج", "التسجيل", "طلب"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_registration_procedures_006",
+    "language": "ar",
+    "category": "registration_procedures",
+    "question": "شو خطوات الالتحاق الإلكتروني؟",
+    "expected_keywords": ["الالتحاق", "الإلكتروني", "التسجيل"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_required_documents_001",
+    "language": "en",
+    "category": "required_documents",
+    "question": "What documents do I need to apply?",
+    "expected_keywords": ["documents", "certified copy", "transcript"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_required_documents_002",
+    "language": "en",
+    "category": "required_documents",
+    "question": "Do I need a certified high school transcript?",
+    "expected_keywords": ["certified", "high school", "transcript"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_required_documents_003",
+    "language": "en",
+    "category": "required_documents",
+    "question": "What papers are required for transfer students?",
+    "expected_keywords": ["transfer students", "documents", "transcript"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_required_documents_004",
+    "language": "ar",
+    "category": "required_documents",
+    "question": "شو الوثائق المطلوبة للتقديم؟",
+    "expected_keywords": ["الوثائق", "كشف علامات", "صورة مصدقة"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_required_documents_005",
+    "language": "ar",
+    "category": "required_documents",
+    "question": "هل لازم أجيب كشف علامات التوجيهي؟",
+    "expected_keywords": ["كشف علامات", "التوجيهي", "مصدق"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_required_documents_006",
+    "language": "ar",
+    "category": "required_documents",
+    "question": "شو أوراق الطالب المحول؟",
+    "expected_keywords": ["الطالب المحول", "وثائق", "كشف علامات"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_scholarships_001",
+    "language": "en",
+    "category": "scholarships",
+    "question": "Tell me about scholarships at Al-Quds University.",
+    "expected_keywords": ["scholarships", "financial aid", "students"],
+    "expected_source_category": "scholarship",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_scholarships_002",
+    "language": "en",
+    "category": "scholarships",
+    "question": "Does the university offer financial aid?",
+    "expected_keywords": ["financial aid", "scholarship", "55%"],
+    "expected_source_category": "scholarship",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_scholarships_003",
+    "language": "en",
+    "category": "scholarships",
+    "question": "How can students get grants or aid?",
+    "expected_keywords": ["aid", "scholarships", "students"],
+    "expected_source_category": "scholarship",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_scholarships_004",
+    "language": "ar",
+    "category": "scholarships",
+    "question": "احكيلي عن المنح الجامعية.",
+    "expected_keywords": ["المنح", "المساعدات المالية", "الطلبة"],
+    "expected_source_category": "scholarship",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_scholarships_005",
+    "language": "ar",
+    "category": "scholarships",
+    "question": "هل في مساعدات مالية للطلاب؟",
+    "expected_keywords": ["مساعدات مالية", "المنح", "55%"],
+    "expected_source_category": "scholarship",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_scholarships_006",
+    "language": "ar",
+    "category": "scholarships",
+    "question": "كيف بقدم على منحة؟",
+    "expected_keywords": ["منحة", "مساعدات", "الطلبة"],
+    "expected_source_category": "scholarship",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_housing_001",
+    "language": "en",
+    "category": "housing",
+    "question": "Tell me about university housing.",
+    "expected_keywords": ["housing", "residence", "Tenzile Erdogan"],
+    "expected_source_category": "housing",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_housing_002",
+    "language": "en",
+    "category": "housing",
+    "question": "Is there student residence on campus?",
+    "expected_keywords": ["residence", "housing", "students"],
+    "expected_source_category": "housing",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_housing_003",
+    "language": "en",
+    "category": "housing",
+    "question": "What is the Tenzile Erdogan residence?",
+    "expected_keywords": ["Tenzile Erdogan", "Residence", "housing"],
+    "expected_source_category": "housing",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_housing_004",
+    "language": "ar",
+    "category": "housing",
+    "question": "احكيلي عن السكن الجامعي.",
+    "expected_keywords": ["السكن", "سكن الطالبات", "الداخلي"],
+    "expected_source_category": "housing",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_housing_005",
+    "language": "ar",
+    "category": "housing",
+    "question": "هل في سكن للطلاب في الجامعة؟",
+    "expected_keywords": ["السكن", "الطلبة", "الجامعة"],
+    "expected_source_category": "housing",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_housing_006",
+    "language": "ar",
+    "category": "housing",
+    "question": "شو معلومات سكن الطالبات؟",
+    "expected_keywords": ["سكن الطالبات", "الداخلي", "الطابق"],
+    "expected_source_category": "housing",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_student_affairs_001",
+    "language": "en",
+    "category": "student_affairs",
+    "question": "Where is the Student Affairs office?",
+    "expected_keywords": ["Student Affairs", "students", "complex"],
+    "expected_source_category": "student_affairs",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_student_affairs_002",
+    "language": "en",
+    "category": "student_affairs",
+    "question": "What does the Deanship of Student Affairs do?",
+    "expected_keywords": ["Deanship of Student Affairs", "students", "services"],
+    "expected_source_category": "student_affairs",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_student_affairs_003",
+    "language": "en",
+    "category": "student_affairs",
+    "question": "Who supports student activities and affairs?",
+    "expected_keywords": ["student affairs", "activities", "students"],
+    "expected_source_category": "student_affairs",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_student_affairs_004",
+    "language": "ar",
+    "category": "student_affairs",
+    "question": "وين عمادة شؤون الطلبة؟",
+    "expected_keywords": ["شؤون الطلبة", "عمادة", "الطلبة"],
+    "expected_source_category": "student_affairs",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_student_affairs_005",
+    "language": "ar",
+    "category": "student_affairs",
+    "question": "شو بتعمل عمادة شؤون الطلبة؟",
+    "expected_keywords": ["عمادة شؤون الطلبة", "خدمات", "الطلبة"],
+    "expected_source_category": "student_affairs",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_student_affairs_006",
+    "language": "ar",
+    "category": "student_affairs",
+    "question": "مين مسؤول عن أنشطة الطلبة؟",
+    "expected_keywords": ["أنشطة", "شؤون الطلبة", "الطلبة"],
+    "expected_source_category": "student_affairs",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_academic_calendar_001",
+    "language": "en",
+    "category": "academic_calendar",
+    "question": "Where can I see the academic calendar?",
+    "expected_keywords": ["Academic Calendar", "semester", "academic year"],
+    "expected_source_category": "academic_calendar",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_academic_calendar_002",
+    "language": "en",
+    "category": "academic_calendar",
+    "question": "When does the semester start?",
+    "expected_keywords": ["calendar", "semester", "academic"],
+    "expected_source_category": "academic_calendar",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_academic_calendar_003",
+    "language": "en",
+    "category": "academic_calendar",
+    "question": "I need dates for the academic year.",
+    "expected_keywords": ["academic year", "calendar", "semester"],
+    "expected_source_category": "academic_calendar",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_academic_calendar_004",
+    "language": "ar",
+    "category": "academic_calendar",
+    "question": "وين التقويم الأكاديمي؟",
+    "expected_keywords": ["التقويم الأكاديمي", "الفصل", "العام الأكاديمي"],
+    "expected_source_category": "academic_calendar",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_academic_calendar_005",
+    "language": "ar",
+    "category": "academic_calendar",
+    "question": "متى يبدأ الفصل الدراسي؟",
+    "expected_keywords": ["الفصل الدراسي", "التقويم", "الأكاديمي"],
+    "expected_source_category": "academic_calendar",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_academic_calendar_006",
+    "language": "ar",
+    "category": "academic_calendar",
+    "question": "بدي مواعيد السنة الأكاديمية.",
+    "expected_keywords": ["السنة الأكاديمية", "التقويم", "الفصل"],
+    "expected_source_category": "academic_calendar",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_library_001",
+    "language": "en",
+    "category": "library",
+    "question": "Tell me about the university library.",
+    "expected_keywords": ["library", "books", "resources"],
+    "expected_source_category": "library",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_library_002",
+    "language": "en",
+    "category": "library",
+    "question": "Does Al-Quds library provide electronic resources?",
+    "expected_keywords": ["library", "electronic resources", "database"],
+    "expected_source_category": "library",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_library_003",
+    "language": "en",
+    "category": "library",
+    "question": "Where can students use library services?",
+    "expected_keywords": ["library services", "students", "resources"],
+    "expected_source_category": "library",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_library_004",
+    "language": "ar",
+    "category": "library",
+    "question": "احكيلي عن مكتبة الجامعة.",
+    "expected_keywords": ["المكتبة", "الكتب", "المصادر"],
+    "expected_source_category": "library",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_library_005",
+    "language": "ar",
+    "category": "library",
+    "question": "هل المكتبة فيها مصادر إلكترونية؟",
+    "expected_keywords": ["المكتبة", "مصادر إلكترونية", "قواعد بيانات"],
+    "expected_source_category": "library",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_library_006",
+    "language": "ar",
+    "category": "library",
+    "question": "وين خدمات المكتبة للطلاب؟",
+    "expected_keywords": ["خدمات المكتبة", "الطلاب", "المصادر"],
+    "expected_source_category": "library",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_campus_life_001",
+    "language": "en",
+    "category": "campus_life",
+    "question": "What is campus life like at Al-Quds University?",
+    "expected_keywords": ["Life at AQU", "campus", "students"],
+    "expected_source_category": "campus_life",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_campus_life_002",
+    "language": "en",
+    "category": "campus_life",
+    "question": "Tell me about student life and campus facilities.",
+    "expected_keywords": ["campus life", "facilities", "students"],
+    "expected_source_category": "campus_life",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_campus_life_003",
+    "language": "en",
+    "category": "campus_life",
+    "question": "Are there activities for students on campus?",
+    "expected_keywords": ["activities", "campus", "student"],
+    "expected_source_category": "campus_life",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_campus_life_004",
+    "language": "ar",
+    "category": "campus_life",
+    "question": "كيف الحياة الجامعية في جامعة القدس؟",
+    "expected_keywords": ["الحياة الجامعية", "الحرم", "الطلبة"],
+    "expected_source_category": "campus_life",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_campus_life_005",
+    "language": "ar",
+    "category": "campus_life",
+    "question": "احكيلي عن مرافق الحرم الجامعي.",
+    "expected_keywords": ["مرافق", "الحرم الجامعي", "الطلبة"],
+    "expected_source_category": "campus_life",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_campus_life_006",
+    "language": "ar",
+    "category": "campus_life",
+    "question": "هل في نشاطات طلابية؟",
+    "expected_keywords": ["نشاطات", "طلابية", "الحياة الجامعية"],
+    "expected_source_category": "campus_life",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_international_exchange_001",
+    "language": "en",
+    "category": "international_exchange",
+    "question": "I am an international student. Where should I start?",
+    "expected_keywords": ["international", "exchange", "students"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_international_exchange_002",
+    "language": "en",
+    "category": "international_exchange",
+    "question": "Does Al-Quds have exchange programs?",
+    "expected_keywords": ["exchange", "international", "program"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_international_exchange_003",
+    "language": "en",
+    "category": "international_exchange",
+    "question": "How can students join international exchange opportunities?",
+    "expected_keywords": ["international exchange", "opportunities", "students"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_international_exchange_004",
+    "language": "ar",
+    "category": "international_exchange",
+    "question": "أنا طالب دولي، من وين أبدأ؟",
+    "expected_keywords": ["دولي", "التبادل", "الطلاب"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_international_exchange_005",
+    "language": "ar",
+    "category": "international_exchange",
+    "question": "هل في برامج تبادل طلابي؟",
+    "expected_keywords": ["التبادل", "دولي", "طلاب"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_international_exchange_006",
+    "language": "ar",
+    "category": "international_exchange",
+    "question": "كيف بقدم على فرصة تبادل دولي؟",
+    "expected_keywords": ["تبادل دولي", "فرص", "الطلاب"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_faculties_departments_001",
+    "language": "en",
+    "category": "faculties_departments",
+    "question": "What faculties does Al-Quds University have?",
+    "expected_keywords": ["faculty", "college", "department"],
+    "expected_source_category": "faculty",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_faculties_departments_002",
+    "language": "en",
+    "category": "faculties_departments",
+    "question": "Tell me about the Faculty of Engineering.",
+    "expected_keywords": ["Faculty of Engineering", "programs", "department"],
+    "expected_source_category": "faculty",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_faculties_departments_003",
+    "language": "en",
+    "category": "faculties_departments",
+    "question": "Which college has science and technology programs?",
+    "expected_keywords": ["Science and Technology", "college", "programs"],
+    "expected_source_category": "faculty",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_faculties_departments_004",
+    "language": "ar",
+    "category": "faculties_departments",
+    "question": "شو الكليات الموجودة في جامعة القدس؟",
+    "expected_keywords": ["الكليات", "كلية", "الأقسام"],
+    "expected_source_category": "faculty",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_faculties_departments_005",
+    "language": "ar",
+    "category": "faculties_departments",
+    "question": "احكيلي عن كلية الهندسة.",
+    "expected_keywords": ["كلية الهندسة", "برامج", "أقسام"],
+    "expected_source_category": "faculty",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_faculties_departments_006",
+    "language": "ar",
+    "category": "faculties_departments",
+    "question": "وين كلية العلوم والتكنولوجيا؟",
+    "expected_keywords": ["العلوم والتكنولوجيا", "كلية", "برامج"],
+    "expected_source_category": "faculty",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_fees_001",
+    "language": "en",
+    "category": "fees",
+    "question": "How much is the application fee?",
+    "expected_keywords": ["fees", "application", "payment"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_fees_002",
+    "language": "en",
+    "category": "fees",
+    "question": "Where can I pay admission or registration fees?",
+    "expected_keywords": ["fees", "payment", "Bank of Palestine"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_fees_003",
+    "language": "en",
+    "category": "fees",
+    "question": "Are there online payment instructions?",
+    "expected_keywords": ["payment", "card", "fees"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_fees_004",
+    "language": "ar",
+    "category": "fees",
+    "question": "كم رسوم طلب الالتحاق؟",
+    "expected_keywords": ["رسوم", "طلب الالتحاق", "الدفع"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_fees_005",
+    "language": "ar",
+    "category": "fees",
+    "question": "وين بدفع رسوم التسجيل؟",
+    "expected_keywords": ["رسوم التسجيل", "الدفع", "بنك فلسطين"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_fees_006",
+    "language": "ar",
+    "category": "fees",
+    "question": "هل في دفع إلكتروني للرسوم؟",
+    "expected_keywords": ["دفع إلكتروني", "بطاقة", "رسوم"],
+    "expected_source_category": "procedure",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_study_abroad_001",
+    "language": "en",
+    "category": "study_abroad",
+    "question": "Can I study abroad through Al-Quds University?",
+    "expected_keywords": ["abroad", "exchange", "international"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_study_abroad_002",
+    "language": "en",
+    "category": "study_abroad",
+    "question": "Are there international mobility opportunities?",
+    "expected_keywords": ["mobility", "international", "exchange"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_study_abroad_003",
+    "language": "en",
+    "category": "study_abroad",
+    "question": "Where can I find study abroad exchange information?",
+    "expected_keywords": ["study abroad", "exchange", "international"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_study_abroad_004",
+    "language": "ar",
+    "category": "study_abroad",
+    "question": "هل بقدر أدرس برا عن طريق الجامعة؟",
+    "expected_keywords": ["الخارج", "التبادل", "الدولي"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_study_abroad_005",
+    "language": "ar",
+    "category": "study_abroad",
+    "question": "في فرص تنقل دولي للطلاب؟",
+    "expected_keywords": ["تنقل دولي", "الطلاب", "تبادل"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_study_abroad_006",
+    "language": "ar",
+    "category": "study_abroad",
+    "question": "وين معلومات الدراسة في الخارج؟",
+    "expected_keywords": ["الدراسة في الخارج", "التبادل", "دولي"],
+    "expected_source_category": "international",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_general_university_services_001",
+    "language": "en",
+    "category": "general_university_services",
+    "question": "What student services are available on campus?",
+    "expected_keywords": ["student services", "campus facilities", "services"],
+    "expected_source_category": "student_services",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_general_university_services_002",
+    "language": "en",
+    "category": "general_university_services",
+    "question": "Tell me about university services for students.",
+    "expected_keywords": ["services", "students", "facilities"],
+    "expected_source_category": "student_services",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "en_general_university_services_003",
+    "language": "en",
+    "category": "general_university_services",
+    "question": "Where can I find campus facilities information?",
+    "expected_keywords": ["campus facilities", "services", "students"],
+    "expected_source_category": "student_services",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_general_university_services_004",
+    "language": "ar",
+    "category": "general_university_services",
+    "question": "شو الخدمات المتاحة للطلاب؟",
+    "expected_keywords": ["الخدمات", "الطلاب", "مرافق"],
+    "expected_source_category": "student_services",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_general_university_services_005",
+    "language": "ar",
+    "category": "general_university_services",
+    "question": "احكيلي عن خدمات الجامعة.",
+    "expected_keywords": ["خدمات الجامعة", "الطلبة", "مرافق"],
+    "expected_source_category": "student_services",
+    "must_not_source_categories": ["academic_staff", "news"]
+  },
+  {
+    "id": "ar_general_university_services_006",
+    "language": "ar",
+    "category": "general_university_services",
+    "question": "وين معلومات مرافق الحرم؟",
+    "expected_keywords": ["مرافق الحرم", "الخدمات", "الطلبة"],
+    "expected_source_category": "student_services",
+    "must_not_source_categories": ["academic_staff", "news"]
+  }
+]

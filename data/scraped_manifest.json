@@ -1,0 +1,851 @@
+{
+  "generated_at": "2026-06-03T16:59:51.838402+00:00",
+  "pages": [
+    {
+      "title": "عمادة القبول والتسجيل - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:54:23.210467+00:00",
+      "content_hash": "f1a16f9187274964435ee5175c39dec8e6fb3e9a63e5d68361afd8f14fc4935b",
+      "source_path": "scraped/ar_admissions-registration-ar.txt"
+    },
+    {
+      "title": "دائرة القبول - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:19.817623+00:00",
+      "content_hash": "fe0b39d979a06cf045b629663180905fecde197d35f034dfbcd753451096b0f5",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar.txt"
+    },
+    {
+      "title": "الشهادات المقبولة - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/accepted-certificates-ar",
+      "language": "ar",
+      "category": "admissions_policy",
+      "scrape_date": "2026-06-03T16:55:10.380430+00:00",
+      "content_hash": "d89e6fc636d5cd8cfda803e3cb65fbd48ec6e25c42ef3eadd2ac3bc31d0fdf14",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_accepted-certificates-ar.txt"
+    },
+    {
+      "title": "إعلانات - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/admissions-announcements-ar",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "68d023bf289dc0d2f7cb56f5a943c9b23eb94dbe39bb6e43e0628d594df89410",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_admissions-announcements-ar.txt"
+    },
+    {
+      "title": "برامج البكالوريوس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/bachelors-program-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:33.572073+00:00",
+      "content_hash": "7619d0e22a1dcef31948f03d618d207bcd2a2013a8181142827f6acbb249dfef",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_bachelors-program-ar.txt"
+    },
+    {
+      "title": "رسوم الالتحاق بتخصصات درجة البكالوريوس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/bachelors-program-ar/admission-fees-for-bachelors-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "",
+      "content_hash": "8c61db6d0ce77ff161e771d67c5488c3dcbd304fbd508173468357a18efcecaf",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_bachelors-program-ar_admission-fees-for-bachelors-ar.txt"
+    },
+    {
+      "title": "برامج البكالوريوس المطروحة - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/bachelors-program-ar/offered-programs-ar",
+      "language": "ar",
+      "category": "admissions_catalog",
+      "scrape_date": "",
+      "content_hash": "6c366c2c6247cbe327d04dd0302dd07364b1def9ff7168395be6cfbbc6628a36",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_bachelors-program-ar_offered-programs-ar.txt"
+    },
+    {
+      "title": "برامج الدبلوم - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/diploma-programs-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:38.435516+00:00",
+      "content_hash": "51e7d850616969cada40f921889c2e4b4fde5a15ef76051b68c7bcc20e20a2d3",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_diploma-programs-ar.txt"
+    },
+    {
+      "title": "رسوم القبول للدبلوم - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/diploma-programs-ar/admission-fees-for-diploma-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:54:49.072001+00:00",
+      "content_hash": "f19acb88fc823cf0c567ba5b6d1c25bcb97ed0b318853219d325cb83dce364cc",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_diploma-programs-ar_admission-fees-for-diploma-ar.txt"
+    },
+    {
+      "title": "برامج الدبلوم المطروحة - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/diploma-programs-ar/diplomas-offered-programs-ar",
+      "language": "ar",
+      "category": "admissions_catalog",
+      "scrape_date": "2026-06-03T16:54:46.763331+00:00",
+      "content_hash": "b35baa8020c723c4199cd906af07c1d20e1737d1a6d91df5c4b173728a21bfc6",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_diploma-programs-ar_diplomas-offered-programs-ar.txt"
+    },
+    {
+      "title": "طلب الإلتحاق المجاني - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/free-enrollment-application-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "",
+      "content_hash": "a486e6e7a1682696583b98af3b2fb035dadce02ca0c509588c3dff40d700ff24",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_free-enrollment-application-ar.txt"
+    },
+    {
+      "title": "الدراسات العليا - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/graduate-studies-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:36.020153+00:00",
+      "content_hash": "ca2d1bd147a93a5a5773f9d00200aa9a6a06650f6d34caa39f26d63f7385a73a",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_graduate-studies-ar.txt"
+    },
+    {
+      "title": "برامج الماجستير المطروحة - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/masters-program-ar/masters-offered-programs-ar",
+      "language": "ar",
+      "category": "admissions_catalog",
+      "scrape_date": "",
+      "content_hash": "bc92ad13bb17a6d5b3f05fb66be45ad476d6036458027ff201b2849e6c9fb7f2",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_masters-program-ar_masters-offered-programs-ar.txt"
+    },
+    {
+      "title": "برامج الدكتوراة المطروحة - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/masters-program-ar/phds-offered-programs-ar",
+      "language": "ar",
+      "category": "admissions_catalog",
+      "scrape_date": "",
+      "content_hash": "b2b0adef490abc8cb8e86b5ef68c89409ce4ca8edfb5ca3d1ae379c5d527493e",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_masters-program-ar_phds-offered-programs-ar.txt"
+    },
+    {
+      "title": "رسوم حجز المقعد في برامج الدراسات العليا - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/masters-program-ar/postgraduate-programs-fees-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "",
+      "content_hash": "97584da83f0df9d26171e3ee6884fbca3c4e3144e656f135690ceacf4f1ca54a",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_masters-program-ar_postgraduate-programs-fees-ar.txt"
+    },
+    {
+      "title": "فريق العمل - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/admissions-ar/our-team-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:40.817340+00:00",
+      "content_hash": "1df9a2186fcde89d97b5e0cfb1b338e8dac86a2c6d34c226c027a7d5b694cde5",
+      "source_path": "scraped/ar_admissions-registration-ar_admissions-ar_our-team-ar.txt"
+    },
+    {
+      "title": "شراء البطاقة - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/card-payment",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "",
+      "content_hash": "bb4c0cf9af27102adf6d873cabfe5a0df2eb67d43b61a2b2c7993d6e04aaf36e",
+      "source_path": "scraped/ar_admissions-registration-ar_card-payment.txt"
+    },
+    {
+      "title": "دائرة التسجيل - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/registration-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:43.314530+00:00",
+      "content_hash": "747709442dde56a4c870614d259f0228dd199829d32881f8f9d454fb911e7518",
+      "source_path": "scraped/ar_admissions-registration-ar_registration-ar.txt"
+    },
+    {
+      "title": "آلية إستخراج الوثائق - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/registration-ar/document-issuance-procedure-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:50.387359+00:00",
+      "content_hash": "c4591987e24efa341225fa9c03375453d7156149b92d09b607ad2723563485e6",
+      "source_path": "scraped/ar_admissions-registration-ar_registration-ar_document-issuance-procedure-ar.txt"
+    },
+    {
+      "title": "إعلانات التسجيل - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/registration-ar/registration-announcements-ar",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "633ccdfbb696c76f88ae5b1e9f8f2196c9256ca990e4ebfc879a17ace52f1911",
+      "source_path": "scraped/ar_admissions-registration-ar_registration-ar_registration-announcements-ar.txt"
+    },
+    {
+      "title": "نماذح التسجيل - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/registration-ar/registration-forms-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:48.100540+00:00",
+      "content_hash": "ce1b71dc016f7344095e0a52df26be6afcd5936fbb45f1af43e8b25e5bd29e4d",
+      "source_path": "scraped/ar_admissions-registration-ar_registration-ar_registration-forms-ar.txt"
+    },
+    {
+      "title": "فريق العمل - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/admissions-registration-ar/registration-ar/registration-team-ar",
+      "language": "ar",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:45.704838+00:00",
+      "content_hash": "9c5a18577995afc793974d0a4c96aebca9c32bc32cf762abee2a996d83156502",
+      "source_path": "scraped/ar_admissions-registration-ar_registration-ar_registration-team-ar.txt"
+    },
+    {
+      "title": "المنح والمساعدات المالية - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/aid-scholarships-ar",
+      "language": "ar",
+      "category": "scholarships",
+      "scrape_date": "2026-06-03T16:55:26.980010+00:00",
+      "content_hash": "a5ce69923c3a77e9484ac18530d50ef8342bbb98e36a29638f3b09ec1782533c",
+      "source_path": "scraped/ar_aid-scholarships-ar.txt"
+    },
+    {
+      "title": "إعلانات القبول Archives - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/category/news-ar/admissions-announcnments",
+      "language": "ar",
+      "category": "category_archive",
+      "scrape_date": "",
+      "content_hash": "30ced0b15b96f03997d8188ae6b1ff2aba1302ee9e91afbfd624bb8a7b5db517",
+      "source_path": "scraped/ar_category_news-ar_admissions-announcnments.txt"
+    },
+    {
+      "title": "الكليات والبرامج - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/faculties-at-al-quds-ar",
+      "language": "ar",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "d81d050641251d4df74e00b7d03e4a79f8cc4d6ba41ef5ff9ae75c8180a67e01",
+      "source_path": "scraped/ar_faculties-at-al-quds-ar.txt"
+    },
+    {
+      "title": "الطاقم الاكاديمي - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/faculties-at-al-quds-ar/academic-staff-ar",
+      "language": "ar",
+      "category": "academic_staff",
+      "scrape_date": "",
+      "content_hash": "ac2e04f8ada75db31bcb14c586d97a5395b2d65fc18966532ba88ea8310478ae",
+      "source_path": "scraped/ar_faculties-at-al-quds-ar_academic-staff-ar.txt"
+    },
+    {
+      "title": "البرامج الأكاديمية - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/faculties-at-al-quds-ar/programs-and-departments-ar",
+      "language": "ar",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "f930e226edff15364a6e2d3c001d5e526b1dbd86cd4deb099e21bd37ff154e54",
+      "source_path": "scraped/ar_faculties-at-al-quds-ar_programs-and-departments-ar.txt"
+    },
+    {
+      "title": "كلية القرآن و الدراسات الإسلامية - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/faculties-at-al-quds-ar/quran-islamic-studies-ar",
+      "language": "ar",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "1db2ca384c0edb07b245fa25c94fceabac6ddd0753c1c3115cae445f36c4f493",
+      "source_path": "scraped/ar_faculties-at-al-quds-ar_quran-islamic-studies-ar.txt"
+    },
+    {
+      "title": "المكتبات - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/home-page-ar/library",
+      "language": "ar",
+      "category": "library",
+      "scrape_date": "2026-06-03T16:55:24.562813+00:00",
+      "content_hash": "e1c4751866608af7ef1169845d57c79f2e49b9ba624265bd4d083f28db3c9e7f",
+      "source_path": "scraped/ar_home-page-ar_library.txt"
+    },
+    {
+      "title": "العلاقات الأكاديمية الدولية - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/international-and-exchange-ar",
+      "language": "ar",
+      "category": "international_exchange",
+      "scrape_date": "2026-06-03T16:55:29.291118+00:00",
+      "content_hash": "4e8764ed62f86f10cb80401548e4ba7e03468bf59ad1285c0d4f21a04235b67c",
+      "source_path": "scraped/ar_international-and-exchange-ar.txt"
+    },
+    {
+      "title": "السكنات الداخلية - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/life-at-aqu-ar/housing-ar",
+      "language": "ar",
+      "category": "housing",
+      "scrape_date": "",
+      "content_hash": "864ca283a86568e422952ca3875abf5757eab78a0f97caf02a5f9580f14662df",
+      "source_path": "scraped/ar_life-at-aqu-ar_housing-ar.txt"
+    },
+    {
+      "title": "استمرار القبول في جامعة القدس للفصل الدراسي الأول من العام الأكاديمي 2025/2026 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/57317/%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%81%d9%8a-%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d9%84%d9%84%d9%81%d8%b5%d9%84-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "d38ab54e9c4bb5967e8db9e8bae6cac6b47c173c3761298e1898ce7eec7c01ea",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_57317_-_-_-_-_-_-_-2.txt"
+    },
+    {
+      "title": "طلبات التحاق مجانية لبرامج الدبلوم والبكالوريوس للعام الأكاديمي 2025/2026 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/57401/%d8%b7%d9%84%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%82-%d9%85%d8%ac%d8%a7%d9%86%d9%8a%d8%a9-%d9%84%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d8%a7%d9%84%d8%af%d8%a8%d9%84%d9%88%d9%85-%d9%88%d8%a7-6",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "e5f4308a80de096e5e633b885d14ca7554c382024c77272b6a7ec883ed2243b1",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_57401_-_-_-_-_-_-6.txt"
+    },
+    {
+      "title": "بدء القبول لبرنامج ماجستير الدراسات الأوروبية في كلية القدس بارد للفصل الأول 2025/2026 مع توفر منحة 100% - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59535/%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%84%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%85%d8%a7%d8%ac%d8%b3%d8%aa%d9%8a%d8%b1-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d8%a7-4",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "55b875baa56c7ca57602bfd5b3eb9649bdf033e69d1daffd269b4d67542bd2b6",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59535_-_-_-_-_-_-4.txt"
+    },
+    {
+      "title": "بدء القبول لبرنامج ماجستير الدراسات الأمريكية في كلية القدس بارد للفصل الأول 2026/2025 مع توفر منحة 75% - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59539/%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%84%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%85%d8%a7%d8%ac%d8%b3%d8%aa%d9%8a%d8%b1-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d8%a7-5",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "fc42f23cd912b754d18e3691a8102b2c907aaffc5a8ae9821c39f4c95db7696f",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59539_-_-_-_-_-_-5.txt"
+    },
+    {
+      "title": "بدء القبول في بكالوريوس الإسعاف والطوارئ في جامعة القدس للفصل الدراسي الأول 2026/2025 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59547/%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%81%d9%8a-%d8%a8%d9%83%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d9%88%d8%b3-%d8%a7%d9%84%d8%a5%d8%b3%d8%b9%d8%a7%d9%81-%d9%88%d8%a7%d9%84%d8%b7%d9%88-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "4cb947dfecce2fba21bc2ee52f23980d137afcb2c0e9e011a0c0aac3138c5367",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59547_-_-_-_-_-_-2.txt"
+    },
+    {
+      "title": "بدء القبول في درجة البكالوريوس في علوم النطق والسمع للفصل الأول من العام الأكاديمي 2026/2025 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59550/%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%81%d9%8a-%d8%af%d8%b1%d8%ac%d8%a9-%d8%a7%d9%84%d8%a8%d9%83%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d9%88%d8%b3-%d9%81%d9%8a-%d8%b9%d9%84%d9%88%d9%85-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "083066a3d3c1d7c6a1dc995518242bf9773549558247b1ffc39eedd58e3e2c3e",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59550_-_-_-_-_-_-_-2.txt"
+    },
+    {
+      "title": "بدء القبول لبرنامج دبلوم تربية الطفل للعام الأكاديمي 2026-2025 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59555/59555",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "332d61b1b21787b83bda593dbbb8481cb8250d6d496af7a8bc02657b1c57b58f",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59555_59555.txt"
+    },
+    {
+      "title": "بدء استقبال طلبات الالتحاق في برنامج الاختصاص في كلية طب الأسنان - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59714/%d8%a8%d8%af%d8%a1-%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d8%a7%d9%84-%d8%b7%d9%84%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%82-%d9%81%d9%8a-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%a7-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "07d09638e3c093d1d46e365a9490dbfeab4e8a7cb6a7cf2b9c5af235bbdc12a6",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59714_-_-_-_-_-_-_-2.txt"
+    },
+    {
+      "title": "بدء القبول في برنامج ماجستير الدراسات الاستراتيجية والسياسات العامة - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59929/%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%81%d9%8a-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%85%d8%a7%d8%ac%d8%b3%d8%aa%d9%8a%d8%b1-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "1a6d1794cc6519bd0297a8263a3aca1482bacd7a43c9bf18cdcb17859b8cc5cc",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59929_-_-_-_-_-.txt"
+    },
+    {
+      "title": "بدء القبول في برنامج ماجستير العلاج النفسي – جامعة القدس منحة 30% | دوام يومين بالأسبوع فقط | تدريب ميداني متميز - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59934/%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%81%d9%8a-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%85%d8%a7%d8%ac%d8%b3%d8%aa%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d8%ac-%d8%a7%d9%84",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "b7acc2fb88201f45726551854fad18380b778120f718da47f646078d94088877",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59934_-_-_-_-_-_-.txt"
+    },
+    {
+      "title": "منح دراسية بنسبة 90% لبرنامج الماجستير في أساليب التدريس (MAT) - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/59950/%d9%85%d9%86%d8%ad-%d8%af%d8%b1%d8%a7%d8%b3%d9%8a%d8%a9-%d8%a8%d9%86%d8%b3%d8%a8%d8%a9-90-%d9%84%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%a7%d9%84%d9%85%d8%a7%d8%ac%d8%b3%d8%aa%d9%8a%d8%b1-%d9%81%d9%8a",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "88da45897b8d2d4f27c8406ca8304897778041e38fc08ce8b5470bada6d72800",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_59950_-_-_-90-_-_-.txt"
+    },
+    {
+      "title": "جامعة القدس تطرح مجموعة من البرامج الأكاديمية في حرمها بالقدس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/61117/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%aa%d8%b7%d8%b1%d8%ad-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d8%a7%d9%84%d8%a3",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "21076fc0cdaabf93254039ad532f8feb4a210f5a21c1a6938cdb10b96620879b",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_61117_-_-_-_-_-_-.txt"
+    },
+    {
+      "title": "جامعة القدس تعلن عن قبول طلبات الالتحاق بكلية الطب ضمن المسار التنافسي لطلبة الفرع العلمي (90% – 93.9%) - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/61123/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d9%82%d8%a8%d9%88%d9%84-%d8%b7%d9%84%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d9%84%d8%aa%d8%ad%d8%a7",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "7e1a349767a1a6837d5f4cf700f3a8bf4f421385d120eda34d676c112951e12d",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_61123_-_-_-_-_-_-.txt"
+    },
+    {
+      "title": "استمرار القبول لبرامج الدراسات العليا في حرم غزة مع منحة 50% للفصل الأول 2025/2026 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/61287/%d8%a7%d8%b3%d8%aa%d9%85%d8%b1%d8%a7%d8%b1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%84%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%84%d9%8a-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "82a804362554756f1673fc7734a22cabce82b0abf0744241f5367fa81f19965d",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_61287_-_-_-_-_-2.txt"
+    },
+    {
+      "title": "استمرار القبول لبرامج الدراسات العليا في حرم غزة مع منحة 50% للفصل الأول 2025/2026 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/61287/استمرار-القبول-لبرامج-الدراسات-العلي-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "685edb3bf41c08959daed9960763d9e9a1d257ed26e296f8375948bfc26a96d8",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_61287_استمرار-القبول-لبرامج-الدراسات-العلي-2.txt"
+    },
+    {
+      "title": "خمس علامات إضافية للطلبة المقدسيين في معدلات القبول بجامعة القدس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/61731/%d8%ae%d9%85%d8%b3%d8%a9-%d8%b9%d9%84%d8%a7%d9%85%d8%a7%d8%aa-%d8%a5%d8%b6%d8%a7%d9%81%d9%8a%d8%a9-%d9%84%d9%84%d8%b7%d9%84%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%af%d8%b3%d9%8a%d9%8a%d9%86-%d9%81",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "0efbfda3fe2c00acd426b1ae911df829043e637df16a81e7f13e2956e041fc4b",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_61731_-_-_-_-_-.txt"
+    },
+    {
+      "title": "خمس علامات إضافية للطلبة المقدسيين في معدلات القبول بجامعة القدس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/61731/خمسة-علامات-إضافية-للطلبة-المقدسيين-ف",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "08e1da796bf2c080189b03ed370fb24bf105906043993d138ceeb65a87af66a9",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_61731_خمسة-علامات-إضافية-للطلبة-المقدسيين-ف.txt"
+    },
+    {
+      "title": "بدء قبول طلبة الثانوية العامة البريطانية GCE, IGCSE في جامعة القدس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/62038/%d8%a8%d8%af%d8%a1-%d9%82%d8%a8%d9%88%d9%84-%d8%b7%d9%84%d8%a8%d8%a9-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%88%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "1129cd2ae1d02d98b98be695ca2b0a397f31a0c87263aa8f81480ea58c709666",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_62038_-_-_-_-_-_-2.txt"
+    },
+    {
+      "title": "بدء قبول طلبة الثانوية العامة البريطانية GCE, IGCSE في جامعة القدس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/62038/بدء-قبول-طلبة-الثانوية-العامة-البريطا-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "73c53f941f029a73649cc2eb187ebe4bc819bb67919f2692cf5dfe8bc714c7c2",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_62038_بدء-قبول-طلبة-الثانوية-العامة-البريطا-2.txt"
+    },
+    {
+      "title": "بدء قبول طلبة الداخل من حملة شهادة البجروت 2025 في جامعة القدس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/62828/%d8%a8%d8%af%d8%a1-%d9%82%d8%a8%d9%88%d9%84-%d8%b7%d9%84%d8%a8%d8%a9-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84-%d9%85%d9%86-%d8%ad%d9%85%d9%84%d8%a9-%d8%b4%d9%87%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%a8-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "893672d0443d4da98d770d5e4b01ec8f9716a84bd737101134809c731645f835",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_62828_-_-_-_-_-_-_-_-2.txt"
+    },
+    {
+      "title": "بدء قبول طلبة الداخل من حملة شهادة البجروت 2025 في جامعة القدس - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/62828/بدء-قبول-طلبة-الداخل-من-حملة-شهادة-الب-2",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "2c1ef00382de326ce8c4efd6818299c71c73e7fbffaca445a94c4ad0c8789636",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_62828_بدء-قبول-طلبة-الداخل-من-حملة-شهادة-الب-2.txt"
+    },
+    {
+      "title": "إعلان بدء القبول للفصل الدراسي الثاني من العام الأكاديمي 2025/2026 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/68238/%d8%b9%d9%84%d8%a7%d9%86-%d8%a8%d8%af%d8%a1-%d8%a7%d9%84%d9%82%d8%a8%d9%88%d9%84-%d9%84%d9%84%d9%81%d8%b5%d9%84-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d9%8a-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d9%85",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "856b3003bd48799e416efb4e3c75f6831b634f45745adce872cb6785db9f411e",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_68238_-_-_-_-_-_-.txt"
+    },
+    {
+      "title": "إعلان بدء القبول للفصل الدراسي الثاني من العام الأكاديمي 2025/2026 - Al-Quds University",
+      "url": "https://www.alquds.edu/ar/news-ar/admissions-announcnments/68238/علان-بدء-القبول-للفصل-الدراسي-الثاني-م",
+      "language": "ar",
+      "category": "news_announcements",
+      "scrape_date": "",
+      "content_hash": "39a965b8a60fd363fd35a43ea35f0504958ba849cf28e5258df81102a9d25b6d",
+      "source_path": "scraped/ar_news-ar_admissions-announcnments_68238_علان-بدء-القبول-للفصل-الدراسي-الثاني-م.txt"
+    },
+    {
+      "title": "Al-Quds University - Al-Quds University جامعة القدس",
+      "url": "https://www.alquds.edu/en",
+      "language": "ar",
+      "category": "general",
+      "scrape_date": "2026-06-03T16:54:16.144837+00:00",
+      "content_hash": "80f3599d43afa0773347b3a9169ffdbfeb2c73220e5b6b1c776c0e4434809ba8",
+      "source_path": "scraped/en.txt"
+    },
+    {
+      "title": "Academic calendar - Al-Quds University",
+      "url": "https://www.alquds.edu/en/academic-calendar",
+      "language": "en",
+      "category": "academic_calendar",
+      "scrape_date": "2026-06-03T16:54:27.863793+00:00",
+      "content_hash": "ac9fd620cd599a9b7071c3479d80cf8a96a3d37a1cca8870f190071652ce71ca",
+      "source_path": "scraped/en_academic-calendar.txt"
+    },
+    {
+      "title": "Admissions & Registration - Al-Quds University",
+      "url": "https://www.alquds.edu/en/admissions-registration",
+      "language": "en",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:54:18.513348+00:00",
+      "content_hash": "456d05a46c810b468d0a773266bad566164920f070ef2b275d26f6b79d6654c3",
+      "source_path": "scraped/en_admissions-registration.txt"
+    },
+    {
+      "title": "Accepted Certificates - Al-Quds University",
+      "url": "https://www.alquds.edu/en/admissions-registration/admissions/accepted-certificates",
+      "language": "en",
+      "category": "admissions_policy",
+      "scrape_date": "2026-06-03T16:54:20.756245+00:00",
+      "content_hash": "04f49a906e7468c5ef216e9b251f87a21912eab171aaab3d813ad35646358072",
+      "source_path": "scraped/en_admissions-registration_admissions_accepted-certificates.txt"
+    },
+    {
+      "title": "Bachelor's Degree Programs Offered - Al-Quds University",
+      "url": "https://www.alquds.edu/en/admissions-registration/admissions/bachelors-program/offered-programs",
+      "language": "en",
+      "category": "admissions_catalog",
+      "scrape_date": "2026-06-03T16:54:44.384810+00:00",
+      "content_hash": "6ed2ed33238ea0fa823ef8cf349a69e66e5e3dade846cadc95864f001c173786",
+      "source_path": "scraped/en_admissions-registration_admissions_bachelors-program_offered-programs.txt"
+    },
+    {
+      "title": "Master's Offered Programs - Al-Quds University",
+      "url": "https://www.alquds.edu/en/admissions-registration/admissions/masters-program/masters-offered-programs",
+      "language": "en",
+      "category": "admissions_catalog",
+      "scrape_date": "2026-06-03T16:55:12.669421+00:00",
+      "content_hash": "8142d1d4d1da6e7a9eb57c117d710d9fe33e114fcedd41655b6129cf6304f590",
+      "source_path": "scraped/en_admissions-registration_admissions_masters-program_masters-offered-programs.txt"
+    },
+    {
+      "title": "PhD Programs Fees - Al-Quds University",
+      "url": "https://www.alquds.edu/en/admissions-registration/admissions/masters-program/phd-programs-fees",
+      "language": "en",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:17.297855+00:00",
+      "content_hash": "0744843a57c3d778aa71500608c7d0b1c94cbb176c59842857bcdce9439beca0",
+      "source_path": "scraped/en_admissions-registration_admissions_masters-program_phd-programs-fees.txt"
+    },
+    {
+      "title": "Postgraduate Programs Fees - Al-Quds University",
+      "url": "https://www.alquds.edu/en/admissions-registration/admissions/masters-program/postgraduate-programs-fees",
+      "language": "en",
+      "category": "registration_procedures",
+      "scrape_date": "2026-06-03T16:55:15.023103+00:00",
+      "content_hash": "1a8cf4d1486635101d60b74fed47924c3c4c6cd1eb5c02eb138ad6556f12f488",
+      "source_path": "scraped/en_admissions-registration_admissions_masters-program_postgraduate-programs-fees.txt"
+    },
+    {
+      "title": "Financial Aid & Scholarships - Al-Quds University",
+      "url": "https://www.alquds.edu/en/aid-scholarships",
+      "language": "en",
+      "category": "scholarships",
+      "scrape_date": "2026-06-03T16:54:25.610392+00:00",
+      "content_hash": "d7a216ca84aea6b02cb05bd69ef4e471144ab72e967a6bfef64ae5d9d293b323",
+      "source_path": "scraped/en_aid-scholarships.txt"
+    },
+    {
+      "title": "Study Abroad Opportunities Archives - Al-Quds University",
+      "url": "https://www.alquds.edu/en/category/international-academic-relations/study-abroad-opportunities",
+      "language": "en",
+      "category": "category_archive",
+      "scrape_date": "2026-06-03T16:55:01.168750+00:00",
+      "content_hash": "5f75b59d2735f7d0ae670e4d978ea0c99da5b7ceeb55dce22bc903e2058509dc",
+      "source_path": "scraped/en_category_international-academic-relations_study-abroad-opportunities.txt"
+    },
+    {
+      "title": "Faculties at Al-Quds - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "2026-06-03T16:54:30.204745+00:00",
+      "content_hash": "f86f9ad686765131a4a6d7ffb2326bf0a5187fe78311f78ecfcae4e28b631167",
+      "source_path": "scraped/en_faculties-at-al-quds.txt"
+    },
+    {
+      "title": "Academic Staff - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/academic-staff",
+      "language": "en",
+      "category": "academic_staff",
+      "scrape_date": "",
+      "content_hash": "870dd815f32afb685c8750d7b1494ed4612de2c43d35d38b3940625d5af7a222",
+      "source_path": "scraped/en_faculties-at-al-quds_academic-staff.txt"
+    },
+    {
+      "title": "Faculty of Arts - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/arts-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "4cbad03de1caf36e6fff17bc8fa5284deba1788f3b5b2d60f6c1b1505c68d13d",
+      "source_path": "scraped/en_faculties-at-al-quds_arts-en.txt"
+    },
+    {
+      "title": "Faculty of Business and Economics - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/business-economics-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "a06f91df63bfd30a29de739b089ea6622840869e2c411cf95b38bb7f072044a2",
+      "source_path": "scraped/en_faculties-at-al-quds_business-economics-en.txt"
+    },
+    {
+      "title": "Faculty of Da'wa & Religion - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/dawah-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "f05482eac42ff72a4a0ada7a0b385d3f7367416af82cd4830ca47c09964086c5",
+      "source_path": "scraped/en_faculties-at-al-quds_dawah-en.txt"
+    },
+    {
+      "title": "Deanship of Graduate Studies - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/deanship-of-graduate-studies",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "76ad61dedb8f101d311ec6a63afd77fbb0d32c6694bd83af8c82e087b2a41dc4",
+      "source_path": "scraped/en_faculties-at-al-quds_deanship-of-graduate-studies.txt"
+    },
+    {
+      "title": "Faculty of Dentistry - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/dentistry-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "dc98356f799b2c9cfc87a9bc57037d8b8587dad51c428b418b996472b2762ff2",
+      "source_path": "scraped/en_faculties-at-al-quds_dentistry-en.txt"
+    },
+    {
+      "title": "Faculty of Educational Science - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/educational-science-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "b3d7680acc5e45a01b7810c018a3d3c1e0d102d078de6d3ddb68b2c0cf118689",
+      "source_path": "scraped/en_faculties-at-al-quds_educational-science-en.txt"
+    },
+    {
+      "title": "Najjad Zeenni Faculty of Engineering - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/engineering-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "4fa18b0e8bffeb6522c8819291995041b0b2d7f369b1caa7608123f91dbeb6b0",
+      "source_path": "scraped/en_faculties-at-al-quds_engineering-en.txt"
+    },
+    {
+      "title": "Faculty of Pharmacy - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/faculty-of-pharmacy",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "de5e0bd0332b6ec7a547ce21123386ef5b43053d588a8934b9221348660314a7",
+      "source_path": "scraped/en_faculties-at-al-quds_faculty-of-pharmacy.txt"
+    },
+    {
+      "title": "Faculty of Health Professions - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/health-professions-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "b7b4f31a3c5e07dd34dd9b0c614438b3409e4b934cd909940c45f92b6eb06be3",
+      "source_path": "scraped/en_faculties-at-al-quds_health-professions-en.txt"
+    },
+    {
+      "title": "Faculty of law - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/law-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "6ea60ac3f3283b3e2087490b55a754143a56389b96a72a03b7a6f139409cbd8a",
+      "source_path": "scraped/en_faculties-at-al-quds_law-en.txt"
+    },
+    {
+      "title": "Faculty of Medicine - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/medicine-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "896c3cbe322b5efe0ba099cd772832689e09ee5dbb1f7c19dae0f5c7c674fdd9",
+      "source_path": "scraped/en_faculties-at-al-quds_medicine-en.txt"
+    },
+    {
+      "title": "Programs and Departments - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/programs-and-departments",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "2026-06-03T16:54:32.537374+00:00",
+      "content_hash": "2b61162b14a734503db3569368187d72f196fa6a3f69db83684b4e9016ce5976",
+      "source_path": "scraped/en_faculties-at-al-quds_programs-and-departments.txt"
+    },
+    {
+      "title": "Faculty of Public Health - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/public-health-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "7c84ee11f4d4628136ca40eb724480fcdc98ae9ec2215e13fba238a80270d37e",
+      "source_path": "scraped/en_faculties-at-al-quds_public-health-en.txt"
+    },
+    {
+      "title": "Faculty of Science and Technology - Al-Quds University",
+      "url": "https://www.alquds.edu/en/faculties-at-al-quds/science-technology-en",
+      "language": "en",
+      "category": "faculties_programs",
+      "scrape_date": "",
+      "content_hash": "40d01e7e60593998c1c36af13796dc4f8d2337cdae3514a566cc7acc1601313f",
+      "source_path": "scraped/en_faculties-at-al-quds_science-technology-en.txt"
+    },
+    {
+      "title": "Student Exchange Program with Budapest Metropolitan University (METU) in Hungary - Al-Quds University",
+      "url": "https://www.alquds.edu/en/international-academic-relations/study-abroad-opportunities/74119/student-exchange-program-with-budapest-metropolitan-university-metu-in-hungary",
+      "language": "en",
+      "category": "news_announcements",
+      "scrape_date": "2026-06-03T16:55:22.237616+00:00",
+      "content_hash": "fd988a269428f08b554fc7fb060b856c63999e844b593ecc7c04820209e39f5f",
+      "source_path": "scraped/en_international-academic-relations_study-abroad-opportunities_74119_student-exchange-program-with-budapest-metropolitan-university-metu-in-hungary.txt"
+    },
+    {
+      "title": "KASTAMONU UNIVERSITY ERASMUS+ KA171 STUDENT MOBILITY FOR STUDIES CALL - Al-Quds University",
+      "url": "https://www.alquds.edu/en/international-academic-relations/study-abroad-opportunities/76514/kastamonu-university-erasmus-ka171-student-mobility-for-studies-call",
+      "language": "en",
+      "category": "news_announcements",
+      "scrape_date": "2026-06-03T16:54:58.897867+00:00",
+      "content_hash": "3c82f514c16f3e8024864f918a3001d13cfedb3ce37e429110454694df48a3f0",
+      "source_path": "scraped/en_international-academic-relations_study-abroad-opportunities_76514_kastamonu-university-erasmus-ka171-student-mobility-for-studies-call.txt"
+    },
+    {
+      "title": "Al-Quds University Secures 19 Master’s Scholarships under the German DAAD Programme for the 2026/2027 Academic Year - Al-Quds University",
+      "url": "https://www.alquds.edu/en/international-academic-relations/study-abroad-opportunities/76526",
+      "language": "en",
+      "category": "scholarships",
+      "scrape_date": "2026-06-03T16:54:56.479309+00:00",
+      "content_hash": "ccac6124d9b70ae4dd2d0c2636e169cc4125f2a2196b41e4f0bfa5a006bed82d",
+      "source_path": "scraped/en_international-academic-relations_study-abroad-opportunities_76526.txt"
+    },
+    {
+      "title": "International Academic Relations - Al-Quds University",
+      "url": "https://www.alquds.edu/en/international-and-exchange",
+      "language": "en",
+      "category": "international_exchange",
+      "scrape_date": "2026-06-03T16:54:51.549679+00:00",
+      "content_hash": "5e9e6e40b0c160dd171a34b3f8e750c5cd96ccf09246ab812201058a700ae173",
+      "source_path": "scraped/en_international-and-exchange.txt"
+    },
+    {
+      "title": "Library - Al-Quds University",
+      "url": "https://www.alquds.edu/en/library",
+      "language": "en",
+      "category": "library",
+      "scrape_date": "2026-06-03T16:54:39.524320+00:00",
+      "content_hash": "5d081304d832841359a302a24c6c2c0928018feddd46d7c7eaac6229c0e9c70a",
+      "source_path": "scraped/en_library.txt"
+    },
+    {
+      "title": "Life at AQU - Al-Quds University",
+      "url": "https://www.alquds.edu/en/life-at-aqu",
+      "language": "en",
+      "category": "campus_life",
+      "scrape_date": "2026-06-03T16:54:34.808151+00:00",
+      "content_hash": "64917896f93a2598a73a326c0effc64d5cfcf076ed1d785f399acce0607ce221",
+      "source_path": "scraped/en_life-at-aqu.txt"
+    },
+    {
+      "title": "Deanship of Student Affairs - Al-Quds University",
+      "url": "https://www.alquds.edu/en/life-at-aqu/deanship-of-student-affairs",
+      "language": "en",
+      "category": "student_affairs",
+      "scrape_date": "2026-06-03T16:54:54.035234+00:00",
+      "content_hash": "8023badd479b91329a35ee6efed65f25a54cff9f74ab4fd10201b81303d712a5",
+      "source_path": "scraped/en_life-at-aqu_deanship-of-student-affairs.txt"
+    },
+    {
+      "title": "Dinning Facilities - Al-Quds University",
+      "url": "https://www.alquds.edu/en/life-at-aqu/dinning-facilities",
+      "language": "en",
+      "category": "campus_life",
+      "scrape_date": "2026-06-03T16:55:05.769181+00:00",
+      "content_hash": "773f10c08f88237fead26be5a06a21ff82a38946c0cd4f88a2b364d92cb80e1e",
+      "source_path": "scraped/en_life-at-aqu_dinning-facilities.txt"
+    },
+    {
+      "title": "Housing - Al-Quds University",
+      "url": "https://www.alquds.edu/en/life-at-aqu/housing",
+      "language": "en",
+      "category": "housing",
+      "scrape_date": "2026-06-03T16:54:37.155049+00:00",
+      "content_hash": "4e88d46bbaabd361678b3400107178404729c4b2a37435ca2d3c9388a91f4160",
+      "source_path": "scraped/en_life-at-aqu_housing.txt"
+    },
+    {
+      "title": "Sports Center - Al-Quds University",
+      "url": "https://www.alquds.edu/en/life-at-aqu/sports-center",
+      "language": "en",
+      "category": "campus_life",
+      "scrape_date": "2026-06-03T16:55:08.030259+00:00",
+      "content_hash": "51afd730ce3bc4e71b545c8fd62fbc0cb68a846e19b2ad8a45d9803f9dc8263e",
+      "source_path": "scraped/en_life-at-aqu_sports-center.txt"
+    },
+    {
+      "title": "Virtual Tour - Al-Quds University",
+      "url": "https://www.alquds.edu/en/life-at-aqu/virtual-tour",
+      "language": "en",
+      "category": "campus_life",
+      "scrape_date": "2026-06-03T16:55:03.453043+00:00",
+      "content_hash": "d04eabfad6b5dd0554f3c6ea0eb73bd909f1f98ea746939b20deea7e6cdd7dfd",
+      "source_path": "scraped/en_life-at-aqu_virtual-tour.txt"
+    },
+    {
+      "title": "Campus & Facilities - University Life",
+      "url": "https://ulife.alquds.edu/our_services/campus-facilities",
+      "language": "en",
+      "category": "student_services",
+      "scrape_date": "2026-06-03T16:54:42.037082+00:00",
+      "content_hash": "2332b52f0f59dedeec7974bf30cdd32f7008bfaa8cd95bd7776ff42d7cc0a932",
+      "source_path": "scraped/our_services_campus-facilities.txt"
+    },
+    {
+      "title": "Housing & Dining - University Life",
+      "url": "https://ulife.alquds.edu/our_services/housing",
+      "language": "en",
+      "category": "housing",
+      "scrape_date": "2026-06-03T16:54:40.823648+00:00",
+      "content_hash": "594490bc9005d271ed384e5ca4399641385e26d3496342b02d9e83bb365b6b41",
+      "source_path": "scraped/our_services_housing.txt"
+    },
+    {
+      "title": "wp-content uploads 2026 03 admission-bulletin-march-2026 pdf",
+      "url": "https://www.alquds.edu/wp-content/uploads/2026/03/admission-bulletin-march-2026.pdf",
+      "language": "en",
+      "category": "general",
+      "scrape_date": "2026-06-03T16:55:31.428700+00:00",
+      "content_hash": "91d798fa0f456ac5d2a6fac1ce2fad417ad2c484e8f1d0ccfa88263ac97b2e75",
+      "source_path": "scraped/wp-content_uploads_2026_03_admission-bulletin-march-2026_pdf.pdf"
+    }
+  ]
+}

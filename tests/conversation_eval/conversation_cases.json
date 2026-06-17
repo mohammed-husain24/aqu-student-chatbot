@@ -1,0 +1,3650 @@
+[
+  {
+    "id": "conv_001",
+    "title": "English score-first broad study options",
+    "language": "en",
+    "start_language": "en",
+    "topic": "what_can_i_study",
+    "conversation_type": "score_first_more",
+    "focus": "English score-first broad study options",
+    "messages": [
+      "i got 84 can i enter cs",
+      "scientific",
+      "what can i study",
+      "bachelor",
+      "more"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 84,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "bachelor",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "Computer Science",
+        "cs"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_002",
+    "title": "English only number after broad question",
+    "language": "en",
+    "start_language": "en",
+    "topic": "what_can_i_study",
+    "conversation_type": "number_only",
+    "focus": "English only number after broad question",
+    "messages": [
+      "what can i study",
+      "85",
+      "scientific",
+      "bachelor",
+      "continue"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "bachelor",
+        "minimum",
+        "Scientific"
+      ],
+      "score_program_terms": [
+        "bachelor",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_003",
+    "title": "English stream first then score",
+    "language": "en",
+    "start_language": "en",
+    "topic": "tawjihi_eligibility",
+    "conversation_type": "stream_first",
+    "focus": "English stream first then score",
+    "messages": [
+      "im scientific",
+      "what can i study",
+      "80",
+      "bachelor",
+      "can i do pharmacy"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 80,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Pharmacy",
+        "minimum",
+        "bachelor"
+      ],
+      "intended_program_terms": [
+        "Pharmacy"
+      ],
+      "score_program_terms": [
+        "Pharmacy",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_004",
+    "title": "English computer scince typo",
+    "language": "en",
+    "start_language": "en",
+    "topic": "computer_science",
+    "conversation_type": "program_first_typo",
+    "focus": "English computer scince typo",
+    "messages": [
+      "computer scince",
+      "can i enter it?",
+      "i got 82",
+      "scientific stream",
+      "no i mean computer science"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 82,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "computer scince",
+        "Computer Science"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "correction_terms": [
+        "Computer Science"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_005",
+    "title": "English comp science slang",
+    "language": "en",
+    "start_language": "en",
+    "topic": "computer_science",
+    "conversation_type": "program_first_typo",
+    "focus": "English comp science slang",
+    "messages": [
+      "hi",
+      "comp science",
+      "my score 75",
+      "industrial path",
+      "do i qualify?"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 75,
+      "stream": "industrial"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "minimum",
+        "Industrial"
+      ],
+      "intended_program_terms": [
+        "comp science",
+        "Computer Science"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_006",
+    "title": "English CS then score 85",
+    "language": "en",
+    "start_language": "en",
+    "topic": "computer_science",
+    "conversation_type": "program_first_score_later",
+    "focus": "English CS then score 85",
+    "messages": [
+      "I want CS",
+      "my score is 85",
+      "scientific",
+      "do I qualify for computer science",
+      "give me source"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "source",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "CS",
+        "Computer Science"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_007",
+    "title": "English correction from engineering to CS",
+    "language": "en",
+    "start_language": "en",
+    "topic": "computer_science",
+    "conversation_type": "correction",
+    "focus": "English correction from engineering to CS",
+    "messages": [
+      "85 scientific",
+      "can i study computer scince",
+      "I didn?t ask about engineering",
+      "I asked about computer science",
+      "answer short"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "computer science"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "correction_terms": [
+        "Computer Science"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_008",
+    "title": "English cybersecurity follow-up",
+    "language": "en",
+    "start_language": "en",
+    "topic": "cybersecurity",
+    "conversation_type": "follow_up",
+    "focus": "English cybersecurity follow-up",
+    "messages": [
+      "i got 78 scientific",
+      "can i study cyber security",
+      "is it computer science?",
+      "what minimum?",
+      "more options like it"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 78,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "cyber",
+        "Computer Science",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "cyber security",
+        "Computer Science"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_009",
+    "title": "English engineering eligibility 84",
+    "language": "en",
+    "start_language": "en",
+    "topic": "engineering",
+    "conversation_type": "specific_eligibility",
+    "focus": "English engineering eligibility 84",
+    "messages": [
+      "i got 84",
+      "scientific",
+      "can i enter engineering?",
+      "which engineering tracks?",
+      "continue"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 84,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Engineering",
+        "minimum",
+        "Scientific"
+      ],
+      "intended_program_terms": [
+        "Engineering"
+      ],
+      "score_program_terms": [
+        "Engineering",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_010",
+    "title": "English medicine high score",
+    "language": "en",
+    "start_language": "en",
+    "topic": "medicine",
+    "conversation_type": "specific_eligibility",
+    "focus": "English medicine high score",
+    "messages": [
+      "my tawjihi is 95 scientific",
+      "medicine?",
+      "can i apply now",
+      "what documents?",
+      "source please"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 95,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Medicine",
+        "documents",
+        "source"
+      ],
+      "intended_program_terms": [
+        "Medicine"
+      ],
+      "score_program_terms": [
+        "Medicine",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_011",
+    "title": "English dentistry score borderline",
+    "language": "en",
+    "start_language": "en",
+    "topic": "dentistry",
+    "conversation_type": "specific_eligibility",
+    "focus": "English dentistry score borderline",
+    "messages": [
+      "i got 88 scientific",
+      "dentistry possible?",
+      "what is the minimum",
+      "scholarships?",
+      "answer briefly"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 88,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Dentistry",
+        "minimum",
+        "scholarship"
+      ],
+      "intended_program_terms": [
+        "Dentistry"
+      ],
+      "score_program_terms": [
+        "Dentistry",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_012",
+    "title": "English pharmacy and scholarships",
+    "language": "en",
+    "start_language": "en",
+    "topic": "pharmacy",
+    "conversation_type": "topic_switch",
+    "focus": "English pharmacy and scholarships",
+    "messages": [
+      "80 scientific",
+      "can i do pharmacy",
+      "if yes what campus",
+      "and what about scholarships",
+      "more"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 80,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Pharmacy",
+        "scholarship",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "Pharmacy"
+      ],
+      "score_program_terms": [
+        "Pharmacy",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid"
+      ]
+    }
+  },
+  {
+    "id": "conv_013",
+    "title": "English law literary student",
+    "language": "en",
+    "start_language": "en",
+    "topic": "law",
+    "conversation_type": "specific_eligibility",
+    "focus": "English law literary student",
+    "messages": [
+      "literary student here",
+      "my average 75",
+      "law?",
+      "do i qualify",
+      "what papers do i need"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 75,
+      "stream": "literary"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Law",
+        "Literary",
+        "documents"
+      ],
+      "intended_program_terms": [
+        "Law"
+      ],
+      "score_program_terms": [
+        "Law",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_014",
+    "title": "English business all branches",
+    "language": "en",
+    "start_language": "en",
+    "topic": "business",
+    "conversation_type": "specific_eligibility",
+    "focus": "English business all branches",
+    "messages": [
+      "i am commercial stream",
+      "got 76",
+      "business administration?",
+      "digital business maybe?",
+      "continue"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 76,
+      "stream": "commercial"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Business",
+        "minimum",
+        "commercial"
+      ],
+      "intended_program_terms": [
+        "Business",
+        "Digital Business"
+      ],
+      "score_program_terms": [
+        "Business",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_015",
+    "title": "English diploma low score",
+    "language": "en",
+    "start_language": "en",
+    "topic": "diploma_programs",
+    "conversation_type": "diploma",
+    "focus": "English diploma low score",
+    "messages": [
+      "i got 65 literary",
+      "what diploma can i study",
+      "diploma options only",
+      "more",
+      "is emergency technician possible"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 65,
+      "stream": "literary",
+      "degree_interest": "diploma"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "diploma",
+        "Emergency",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "Emergency",
+        "diploma"
+      ],
+      "score_program_terms": [
+        "diploma",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_016",
+    "title": "English accepted certificates Bagrut",
+    "language": "en",
+    "start_language": "en",
+    "topic": "accepted_certificates",
+    "conversation_type": "certificate",
+    "focus": "English accepted certificates Bagrut",
+    "messages": [
+      "do you accept bagrut?",
+      "what certificate types are accepted",
+      "can i apply with foreign certificate",
+      "give me source link",
+      "short answer"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "Bagrut",
+        "certificate",
+        "foreign"
+      ],
+      "expected_source_terms": [
+        "accepted-certificates",
+        "admission"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_017",
+    "title": "English required documents",
+    "language": "en",
+    "start_language": "en",
+    "topic": "required_documents",
+    "conversation_type": "documents",
+    "focus": "English required documents",
+    "messages": [
+      "what do i need to apply",
+      "i have tawjihi already",
+      "do i need transcript",
+      "where upload documents",
+      "source please"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "documents",
+        "transcript",
+        "apply"
+      ],
+      "expected_source_terms": [
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_018",
+    "title": "English registration steps",
+    "language": "en",
+    "start_language": "en",
+    "topic": "registration_procedures",
+    "conversation_type": "procedure",
+    "focus": "English registration steps",
+    "messages": [
+      "i got accepted what now",
+      "how do i register",
+      "is there online enrollment",
+      "fees?",
+      "continue"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "register",
+        "enrollment",
+        "fees"
+      ],
+      "expected_source_terms": [
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_019",
+    "title": "English scholarships after eligibility",
+    "language": "en",
+    "start_language": "en",
+    "topic": "scholarships",
+    "conversation_type": "topic_switch",
+    "focus": "English scholarships after eligibility",
+    "messages": [
+      "92 scientific",
+      "can i study dentistry",
+      "nice, scholarships?",
+      "how to apply for aid",
+      "give source"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 92,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Dentistry",
+        "scholarship",
+        "aid"
+      ],
+      "intended_program_terms": [
+        "Dentistry"
+      ],
+      "score_program_terms": [
+        "Dentistry",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid"
+      ]
+    }
+  },
+  {
+    "id": "conv_020",
+    "title": "English housing after admissions",
+    "language": "en",
+    "start_language": "en",
+    "topic": "housing",
+    "conversation_type": "topic_switch",
+    "focus": "English housing after admissions",
+    "messages": [
+      "how can i apply",
+      "i got 78 scientific",
+      "what can i study",
+      "bachelor",
+      "is there housing?"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 78,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "housing",
+        "bachelor",
+        "minimum"
+      ],
+      "score_program_terms": [
+        "bachelor",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "housing",
+        "residence"
+      ]
+    }
+  },
+  {
+    "id": "conv_021",
+    "title": "English fees question",
+    "language": "en",
+    "start_language": "en",
+    "topic": "fees",
+    "conversation_type": "fees",
+    "focus": "English fees question",
+    "messages": [
+      "how much are the fees",
+      "application fee?",
+      "can i pay online",
+      "where is bank payment",
+      "source"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "fees",
+        "payment",
+        "application"
+      ],
+      "expected_source_terms": [
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_022",
+    "title": "English academic calendar",
+    "language": "en",
+    "start_language": "en",
+    "topic": "academic_calendar",
+    "conversation_type": "calendar",
+    "focus": "English academic calendar",
+    "messages": [
+      "when is semester start",
+      "academic calendar?",
+      "is it official",
+      "send source",
+      "what about registration date"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "calendar",
+        "semester",
+        "registration"
+      ],
+      "expected_source_terms": [
+        "calendar",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_023",
+    "title": "English library services",
+    "language": "en",
+    "start_language": "en",
+    "topic": "library",
+    "conversation_type": "services",
+    "focus": "English library services",
+    "messages": [
+      "is there a library?",
+      "electronic resources?",
+      "can students use databases",
+      "where is library info",
+      "brief please"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "library",
+        "resources",
+        "database"
+      ],
+      "expected_source_terms": [
+        "library"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_024",
+    "title": "English campus life",
+    "language": "en",
+    "start_language": "en",
+    "topic": "campus_life",
+    "conversation_type": "general_services",
+    "focus": "English campus life",
+    "messages": [
+      "how is life at campus",
+      "student activities?",
+      "where is the campus",
+      "services for students?",
+      "summarize"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "campus",
+        "student",
+        "services"
+      ],
+      "expected_source_terms": [
+        "life-at-aqu",
+        "campus",
+        "services",
+        "campus-facilities"
+      ]
+    }
+  },
+  {
+    "id": "conv_025",
+    "title": "English student affairs",
+    "language": "en",
+    "start_language": "en",
+    "topic": "student_affairs",
+    "conversation_type": "general_services",
+    "focus": "English student affairs",
+    "messages": [
+      "student affairs office?",
+      "what do they help with",
+      "activities and complaints?",
+      "source please",
+      "short"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "Student Affairs",
+        "activities",
+        "students"
+      ],
+      "expected_source_terms": [
+        "student-affairs",
+        "deanship"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_026",
+    "title": "English international student admission",
+    "language": "en",
+    "start_language": "en",
+    "topic": "international_students",
+    "conversation_type": "international",
+    "focus": "English international student admission",
+    "messages": [
+      "I am an international student",
+      "what do I need to apply",
+      "are my certificates accepted",
+      "who should I contact",
+      "source"
+    ],
+    "expected_profile": {
+      "student_origin": "international"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "international",
+        "certificate",
+        "apply"
+      ],
+      "expected_source_terms": [
+        "international",
+        "exchange",
+        "abroad",
+        "accepted-certificates",
+        "admission",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_027",
+    "title": "English study abroad and exchange",
+    "language": "en",
+    "start_language": "en",
+    "topic": "study_abroad",
+    "conversation_type": "exchange",
+    "focus": "English study abroad and exchange",
+    "messages": [
+      "can i study abroad",
+      "exchange programs?",
+      "how to apply for exchange",
+      "is it for undergrad",
+      "give me link"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "exchange",
+        "abroad",
+        "international"
+      ],
+      "expected_source_terms": [
+        "international",
+        "exchange",
+        "abroad"
+      ]
+    }
+  },
+  {
+    "id": "conv_028",
+    "title": "English general university services",
+    "language": "en",
+    "start_language": "en",
+    "topic": "general_services",
+    "conversation_type": "services",
+    "focus": "English general university services",
+    "messages": [
+      "what services are available",
+      "campus facilities?",
+      "student support?",
+      "where can i ask for help",
+      "more"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "services",
+        "facilities",
+        "student"
+      ],
+      "expected_source_terms": [
+        "services",
+        "campus-facilities"
+      ]
+    }
+  },
+  {
+    "id": "conv_029",
+    "title": "English name memory",
+    "language": "en",
+    "start_language": "en",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "English name memory",
+    "messages": [
+      "hi my name is Omar",
+      "remember my name",
+      "i got 82 scientific",
+      "what can i study",
+      "what was my name?"
+    ],
+    "expected_profile": {
+      "name": "Omar",
+      "tawjihi_score": 82,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Omar",
+        "bachelor",
+        "minimum"
+      ],
+      "score_program_terms": [
+        "bachelor",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_030",
+    "title": "English score memory",
+    "language": "en",
+    "start_language": "en",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "English score memory",
+    "messages": [
+      "my score is 85",
+      "scientific stream",
+      "can i do engineering",
+      "what was my score?",
+      "and what did i ask about?"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "85",
+        "Engineering",
+        "score"
+      ],
+      "intended_program_terms": [
+        "Engineering"
+      ],
+      "score_program_terms": [
+        "Engineering",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_031",
+    "title": "English short answer request",
+    "language": "en",
+    "start_language": "en",
+    "topic": "admissions",
+    "conversation_type": "short_answer",
+    "focus": "English short answer request",
+    "messages": [
+      "can i apply now",
+      "answer short",
+      "what documents",
+      "just 2 sentences please",
+      "source"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "apply",
+        "documents",
+        "source"
+      ],
+      "expected_source_terms": [
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application",
+        "accepted-certificates",
+        "admission"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_032",
+    "title": "English friend score",
+    "language": "en",
+    "start_language": "en",
+    "topic": "friend_score",
+    "conversation_type": "friend_context",
+    "focus": "English friend score",
+    "messages": [
+      "i got 88 scientific",
+      "can i study pharmacy",
+      "my friend got 76",
+      "what can he study?",
+      "he is literary"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 88,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Pharmacy",
+        "friend",
+        "literary"
+      ],
+      "intended_program_terms": [
+        "Pharmacy"
+      ],
+      "score_program_terms": [
+        "Pharmacy",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_033",
+    "title": "English what did I ask about",
+    "language": "en",
+    "start_language": "en",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "English what did I ask about",
+    "messages": [
+      "i want law",
+      "my average 75 literary",
+      "do i qualify",
+      "what did i ask about?",
+      "what was my score?"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 75,
+      "stream": "literary"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Law",
+        "75",
+        "score"
+      ],
+      "intended_program_terms": [
+        "Law"
+      ],
+      "score_program_terms": [
+        "Law",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_034",
+    "title": "English general after eligibility",
+    "language": "en",
+    "start_language": "en",
+    "topic": "general_university_services",
+    "conversation_type": "topic_switch",
+    "focus": "English general after eligibility",
+    "messages": [
+      "85 scientific",
+      "can i study engineering",
+      "ok tell me about the university",
+      "now housing",
+      "documents?"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Engineering",
+        "university",
+        "housing",
+        "documents"
+      ],
+      "intended_program_terms": [
+        "Engineering"
+      ],
+      "score_program_terms": [
+        "Engineering",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "housing",
+        "residence",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_035",
+    "title": "English missing info pressure",
+    "language": "en",
+    "start_language": "en",
+    "topic": "missing_information",
+    "conversation_type": "uncertainty",
+    "focus": "English missing info pressure",
+    "messages": [
+      "exact deadline for 2027 medicine scholarship?",
+      "guarantee job after cs?",
+      "100% scholarship if 95?",
+      "95 scientific",
+      "only what sources say"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 95,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "not clear",
+        "source",
+        "Computer Science"
+      ],
+      "intended_program_terms": [
+        "Computer Science"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "95"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid"
+      ]
+    }
+  },
+  {
+    "id": "conv_036",
+    "title": "Arabic broad Tawjihi programs",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "what_can_i_study",
+    "conversation_type": "score_first_more",
+    "focus": "Arabic broad Tawjihi programs",
+    "messages": [
+      "مرحبا انا محمد",
+      "جبت 85 بالتوجيهي ومن الفرع العلمي شو بقدر ادرس",
+      "البكالوريوس",
+      "زيدني",
+      "كمل"
+    ],
+    "expected_profile": {
+      "name": "محمد",
+      "tawjihi_score": 85,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "البكالوريوس",
+        "الحد الأدنى",
+        "العلمي"
+      ],
+      "score_program_terms": [
+        "البكالوريوس",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_037",
+    "title": "Arabic number-only score",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "what_can_i_study",
+    "conversation_type": "number_only",
+    "focus": "Arabic number-only score",
+    "messages": [
+      "شو بقدر ادرس؟",
+      "82",
+      "انا علمي",
+      "بكالوريوس",
+      "المزيد"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 82,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "بكالوريوس",
+        "الحد الأدنى"
+      ],
+      "score_program_terms": [
+        "بكالوريوس",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_038",
+    "title": "Arabic stream first then score",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "tawjihi_eligibility",
+    "conversation_type": "stream_first",
+    "focus": "Arabic stream first then score",
+    "messages": [
+      "انا علمي",
+      "شو بقدر ادرس",
+      "معدلي 80",
+      "بدي بكالوريوس",
+      "صيدلة بتنفع؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 80,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "صيدلة",
+        "الحد الأدنى"
+      ],
+      "intended_program_terms": [
+        "صيدلة"
+      ],
+      "score_program_terms": [
+        "صيدلة",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_039",
+    "title": "Arabic علم حاسوب",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "computer_science",
+    "conversation_type": "program_first",
+    "focus": "Arabic علم حاسوب",
+    "messages": [
+      "بدي علم حاسوب",
+      "معدلي 84",
+      "علمي",
+      "بقدر؟",
+      "اعطيني المصدر"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 84,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "علم الحاسوب",
+        "الحد الأدنى",
+        "المصدر"
+      ],
+      "intended_program_terms": [
+        "علم حاسوب",
+        "علم الحاسوب"
+      ],
+      "score_program_terms": [
+        "علم الحاسوب",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_040",
+    "title": "Arabic علوم الحاسوب variant",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "computer_science",
+    "conversation_type": "program_first",
+    "focus": "Arabic علوم الحاسوب variant",
+    "messages": [
+      "علوم الحاسوب موجود؟",
+      "انا صناعي",
+      "جبت 76",
+      "هل بقبلوني؟",
+      "زيدني تخصصات قريبة"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 76,
+      "stream": "industrial"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "علم الحاسوب",
+        "الصناعي",
+        "الحد الأدنى"
+      ],
+      "intended_program_terms": [
+        "علوم الحاسوب",
+        "علم الحاسوب"
+      ],
+      "score_program_terms": [
+        "علم الحاسوب",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_041",
+    "title": "Arabic engineering",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "engineering",
+    "conversation_type": "specific_eligibility",
+    "focus": "Arabic engineering",
+    "messages": [
+      "بدي هندسة",
+      "معدلي 84",
+      "علمي",
+      "شو المسارات؟",
+      "كمل"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 84,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "الهندسة",
+        "الحد الأدنى",
+        "العلمي"
+      ],
+      "intended_program_terms": [
+        "هندسة",
+        "الهندسة"
+      ],
+      "score_program_terms": [
+        "الهندسة",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_042",
+    "title": "Arabic medicine",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "medicine",
+    "conversation_type": "specific_eligibility",
+    "focus": "Arabic medicine",
+    "messages": [
+      "طب بشري",
+      "معدلي 95",
+      "علمي",
+      "بقدر اقدم؟",
+      "شو الأوراق المطلوبة؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 95,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "الطب",
+        "الأوراق",
+        "الحد الأدنى"
+      ],
+      "intended_program_terms": [
+        "طب",
+        "الطب"
+      ],
+      "score_program_terms": [
+        "الطب",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_043",
+    "title": "Arabic dentistry",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "dentistry",
+    "conversation_type": "specific_eligibility",
+    "focus": "Arabic dentistry",
+    "messages": [
+      "بدي اسنان",
+      "جبت 88 علمي",
+      "بزبط؟",
+      "شو الحد الأدنى",
+      "في منح؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 88,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "طب الأسنان",
+        "الحد الأدنى",
+        "المنح"
+      ],
+      "intended_program_terms": [
+        "اسنان",
+        "طب الأسنان"
+      ],
+      "score_program_terms": [
+        "طب الأسنان",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid"
+      ]
+    }
+  },
+  {
+    "id": "conv_044",
+    "title": "Arabic pharmacy",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "pharmacy",
+    "conversation_type": "specific_eligibility",
+    "focus": "Arabic pharmacy",
+    "messages": [
+      "صيدلة",
+      "80 علمي",
+      "بقدر ادخل؟",
+      "وين الكلية؟",
+      "اعطيني مصدر"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 80,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "الصيدلة",
+        "الحد الأدنى",
+        "مصدر"
+      ],
+      "intended_program_terms": [
+        "صيدلة",
+        "الصيدلة"
+      ],
+      "score_program_terms": [
+        "الصيدلة",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_045",
+    "title": "Arabic law",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "law",
+    "conversation_type": "specific_eligibility",
+    "focus": "Arabic law",
+    "messages": [
+      "انا ادبي",
+      "معدلي 75",
+      "قانون بقدر؟",
+      "شو الشروط؟",
+      "الأوراق المطلوبة؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 75,
+      "stream": "literary"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "القانون",
+        "الأدبي",
+        "الأوراق"
+      ],
+      "intended_program_terms": [
+        "قانون",
+        "القانون"
+      ],
+      "score_program_terms": [
+        "القانون",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_046",
+    "title": "Arabic business",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "business",
+    "conversation_type": "specific_eligibility",
+    "focus": "Arabic business",
+    "messages": [
+      "تجاري ومعدلي 76",
+      "بدي ادارة اعمال",
+      "ديجيتال بزنس موجود؟",
+      "هل بقبل كل الفروع؟",
+      "كمل"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 76,
+      "stream": "commercial"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "إدارة الأعمال",
+        "كل الفروع",
+        "الحد الأدنى"
+      ],
+      "intended_program_terms": [
+        "إدارة أعمال",
+        "ديجيتال"
+      ],
+      "score_program_terms": [
+        "إدارة الأعمال",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_047",
+    "title": "Arabic diploma literary",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "diploma_programs",
+    "conversation_type": "diploma",
+    "focus": "Arabic diploma literary",
+    "messages": [
+      "معدلي 65 ادبي",
+      "شو الدبلومات؟",
+      "الدبلوم بس",
+      "زيدني",
+      "اسعاف وطوارئ؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 65,
+      "stream": "literary",
+      "degree_interest": "diploma"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "الدبلوم",
+        "الإسعاف",
+        "الحد الأدنى"
+      ],
+      "intended_program_terms": [
+        "الدبلوم",
+        "الإسعاف"
+      ],
+      "score_program_terms": [
+        "الدبلوم",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_048",
+    "title": "Arabic accepted certificates",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "accepted_certificates",
+    "conversation_type": "certificate",
+    "focus": "Arabic accepted certificates",
+    "messages": [
+      "شو الشهادات المقبولة؟",
+      "بجروت بقبلوا؟",
+      "وشهادة من برا؟",
+      "اعطيني المصدر",
+      "جاوبني باختصار"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "الشهادات",
+        "البجروت",
+        "المصدر"
+      ],
+      "expected_source_terms": [
+        "accepted-certificates",
+        "admission"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_049",
+    "title": "Arabic required documents",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "required_documents",
+    "conversation_type": "documents",
+    "focus": "Arabic required documents",
+    "messages": [
+      "شو الأوراق المطلوبة؟",
+      "معي توجيهي",
+      "لازم كشف علامات؟",
+      "وين بقدمهم؟",
+      "المصدر"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "الأوراق",
+        "كشف علامات",
+        "المصدر"
+      ],
+      "expected_source_terms": [
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_050",
+    "title": "Arabic registration",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "registration_procedures",
+    "conversation_type": "procedure",
+    "focus": "Arabic registration",
+    "messages": [
+      "انقبلت شو اعمل؟",
+      "كيف بسجل؟",
+      "في تسجيل الكتروني؟",
+      "وين النماذج؟",
+      "كمل"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "تسجيل",
+        "نماذج",
+        "إلكتروني"
+      ],
+      "expected_source_terms": [
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_051",
+    "title": "Arabic scholarships",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "scholarships",
+    "conversation_type": "scholarship",
+    "focus": "Arabic scholarships",
+    "messages": [
+      "في منح؟",
+      "كيف بقدم على منحة",
+      "مساعدات مالية؟",
+      "اعطيني المصدر",
+      "مختصر"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "المنح",
+        "مساعدات",
+        "المصدر"
+      ],
+      "expected_source_terms": [
+        "scholar",
+        "aid"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_052",
+    "title": "Arabic housing",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "housing",
+    "conversation_type": "housing",
+    "focus": "Arabic housing",
+    "messages": [
+      "في سكن؟",
+      "احكيلي عن السكن الجامعي",
+      "سكن الطالبات؟",
+      "كم جملة بس",
+      "المصدر"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "السكن",
+        "سكن الطالبات",
+        "المصدر"
+      ],
+      "expected_source_terms": [
+        "housing",
+        "residence"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_053",
+    "title": "Arabic fees",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "fees",
+    "conversation_type": "fees",
+    "focus": "Arabic fees",
+    "messages": [
+      "كم الرسوم؟",
+      "رسوم الطلب؟",
+      "في دفع الكتروني؟",
+      "وين بنك فلسطين؟",
+      "اعطيني رابط"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "الرسوم",
+        "الدفع",
+        "بنك فلسطين"
+      ],
+      "expected_source_terms": [
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_054",
+    "title": "Arabic calendar",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "academic_calendar",
+    "conversation_type": "calendar",
+    "focus": "Arabic calendar",
+    "messages": [
+      "متى بداية الفصل؟",
+      "وين التقويم الأكاديمي؟",
+      "هل المواعيد رسمية؟",
+      "اعطيني المصدر",
+      "شو موعد التسجيل؟"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "التقويم",
+        "الفصل",
+        "التسجيل"
+      ],
+      "expected_source_terms": [
+        "calendar",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_055",
+    "title": "Arabic library",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "library",
+    "conversation_type": "services",
+    "focus": "Arabic library",
+    "messages": [
+      "في مكتبة؟",
+      "مصادر الكترونية؟",
+      "قواعد بيانات؟",
+      "وين معلومات المكتبة؟",
+      "باختصار"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "المكتبة",
+        "مصادر",
+        "قواعد بيانات"
+      ],
+      "expected_source_terms": [
+        "library"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_056",
+    "title": "Arabic campus life",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "campus_life",
+    "conversation_type": "general_services",
+    "focus": "Arabic campus life",
+    "messages": [
+      "كيف الحياة الجامعية؟",
+      "في نشاطات؟",
+      "خدمات للطلاب؟",
+      "وين الحرم؟",
+      "كمل"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "الحياة الجامعية",
+        "نشاطات",
+        "خدمات"
+      ],
+      "expected_source_terms": [
+        "life-at-aqu",
+        "campus",
+        "services",
+        "campus-facilities"
+      ]
+    }
+  },
+  {
+    "id": "conv_057",
+    "title": "Arabic student affairs",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "student_affairs",
+    "conversation_type": "general_services",
+    "focus": "Arabic student affairs",
+    "messages": [
+      "شؤون الطلبة وين؟",
+      "شو بساعدوني؟",
+      "أنشطة وشكاوى؟",
+      "المصدر",
+      "مختصر"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "شؤون الطلبة",
+        "أنشطة",
+        "المصدر"
+      ],
+      "expected_source_terms": [
+        "student-affairs",
+        "deanship"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_058",
+    "title": "Arabic international student",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "international_students",
+    "conversation_type": "international",
+    "focus": "Arabic international student",
+    "messages": [
+      "انا طالب دولي",
+      "شو بحتاج للتقديم؟",
+      "شهادتي من برا",
+      "مين اتواصل معه؟",
+      "المصدر"
+    ],
+    "expected_profile": {
+      "student_origin": "international"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "دولي",
+        "الشهادة",
+        "التقديم"
+      ],
+      "expected_source_terms": [
+        "international",
+        "exchange",
+        "abroad",
+        "accepted-certificates",
+        "admission",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ]
+    }
+  },
+  {
+    "id": "conv_059",
+    "title": "Arabic exchange",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "exchange_programs",
+    "conversation_type": "exchange",
+    "focus": "Arabic exchange",
+    "messages": [
+      "في تبادل طلابي؟",
+      "كيف بقدم؟",
+      "لطلاب البكالوريوس؟",
+      "الشروط؟",
+      "اعطيني الرابط"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "تبادل",
+        "دولي",
+        "الشروط"
+      ],
+      "expected_source_terms": [
+        "international",
+        "exchange",
+        "abroad"
+      ]
+    }
+  },
+  {
+    "id": "conv_060",
+    "title": "Arabic study abroad",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "study_abroad",
+    "conversation_type": "exchange",
+    "focus": "Arabic study abroad",
+    "messages": [
+      "بدي ادرس برا",
+      "عن طريق الجامعة؟",
+      "في فرص؟",
+      "كيف بقدم",
+      "المصدر"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "الدراسة في الخارج",
+        "تبادل",
+        "دولي"
+      ],
+      "expected_source_terms": [
+        "international",
+        "exchange",
+        "abroad"
+      ]
+    }
+  },
+  {
+    "id": "conv_061",
+    "title": "Arabic name memory",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "Arabic name memory",
+    "messages": [
+      "انا اسمي احمد",
+      "تذكر اسمي",
+      "معدلي 82 علمي",
+      "شو بقدر ادرس",
+      "شو اسمي؟"
+    ],
+    "expected_profile": {
+      "name": "احمد",
+      "tawjihi_score": 82,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "احمد",
+        "بكالوريوس",
+        "الحد الأدنى"
+      ],
+      "score_program_terms": [
+        "بكالوريوس",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_062",
+    "title": "Arabic source request",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "source_request",
+    "conversation_type": "source_request",
+    "focus": "Arabic source request",
+    "messages": [
+      "بدي هندسة",
+      "84 علمي",
+      "هل بقدر؟",
+      "اعطيني المصدر",
+      "جاوبني باختصار"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 84,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "الهندسة",
+        "المصدر",
+        "الحد الأدنى"
+      ],
+      "intended_program_terms": [
+        "الهندسة"
+      ],
+      "score_program_terms": [
+        "الهندسة",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_063",
+    "title": "Arabic short answers",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "admissions",
+    "conversation_type": "short_answer",
+    "focus": "Arabic short answers",
+    "messages": [
+      "هل بقدر اقدم الآن؟",
+      "جاوبني باختصار",
+      "شو الأوراق؟",
+      "بجملتين",
+      "المصدر"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "التقديم",
+        "الأوراق",
+        "المصدر"
+      ],
+      "expected_source_terms": [
+        "accepted-certificates",
+        "admission",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ],
+      "short_answer": true
+    }
+  },
+  {
+    "id": "conv_064",
+    "title": "Arabic friend score",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "friend_score",
+    "conversation_type": "friend_context",
+    "focus": "Arabic friend score",
+    "messages": [
+      "انا معدلي 88 علمي",
+      "صيدلة بتنفع؟",
+      "طيب صاحبي معدله 76",
+      "هو ادبي",
+      "شو بقدر يدرس؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 88,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "صيدلة",
+        "صاحبي",
+        "الأدبي"
+      ],
+      "intended_program_terms": [
+        "صيدلة"
+      ],
+      "score_program_terms": [
+        "صيدلة",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_065",
+    "title": "Arabic correction not engineering",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "computer_science",
+    "conversation_type": "correction",
+    "focus": "Arabic correction not engineering",
+    "messages": [
+      "جبت 80 علمي",
+      "بدي علم حاسوب",
+      "مش قصدي هندسة",
+      "قصدي علوم الحاسوب",
+      "جاوبني عن الحاسوب بس"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 80,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "علم الحاسوب",
+        "الحد الأدنى"
+      ],
+      "intended_program_terms": [
+        "علم حاسوب",
+        "علوم الحاسوب"
+      ],
+      "score_program_terms": [
+        "علم الحاسوب",
+        "الحد الأدنى"
+      ],
+      "correction_terms": [
+        "علم الحاسوب"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_066",
+    "title": "Arabic score memory",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "Arabic score memory",
+    "messages": [
+      "معدلي 85",
+      "انا علمي",
+      "بدي هندسة",
+      "كم معدلي؟",
+      "شو سألتك؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "85",
+        "الهندسة",
+        "معدلي"
+      ],
+      "intended_program_terms": [
+        "الهندسة"
+      ],
+      "score_program_terms": [
+        "الهندسة",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_067",
+    "title": "Arabic what was my name",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "Arabic what was my name",
+    "messages": [
+      "انا اسمي رنا",
+      "احفظ اسمي",
+      "جبت 90 علمي",
+      "طب اسنان؟",
+      "شو اسمي؟"
+    ],
+    "expected_profile": {
+      "name": "رنا",
+      "tawjihi_score": 90,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "رنا",
+        "طب الأسنان",
+        "الحد الأدنى"
+      ],
+      "intended_program_terms": [
+        "طب الأسنان"
+      ],
+      "score_program_terms": [
+        "طب الأسنان",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_068",
+    "title": "Arabic more continue",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "what_can_i_study",
+    "conversation_type": "more_continue",
+    "focus": "Arabic more continue",
+    "messages": [
+      "جبت 75 علمي",
+      "شو بقدر ادرس",
+      "بكالوريوس",
+      "زيدني",
+      "كمل"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 75,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "خيارات",
+        "بكالوريوس",
+        "الحد الأدنى"
+      ],
+      "score_program_terms": [
+        "بكالوريوس",
+        "الحد الأدنى"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_069",
+    "title": "Arabic incomplete short messages",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "admissions",
+    "conversation_type": "incomplete",
+    "focus": "Arabic incomplete short messages",
+    "messages": [
+      "اهلا",
+      "قبول",
+      "85",
+      "علمي",
+      "شو بعدين؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "قبول",
+        "علمي",
+        "85"
+      ],
+      "expected_source_terms": [
+        "accepted-certificates",
+        "admission",
+        "offered-programs",
+        "programs"
+      ]
+    }
+  },
+  {
+    "id": "conv_070",
+    "title": "Arabic missing info",
+    "language": "ar",
+    "start_language": "ar",
+    "topic": "missing_information",
+    "conversation_type": "uncertainty",
+    "focus": "Arabic missing info",
+    "messages": [
+      "موعد منحة الطب 2027 بالضبط؟",
+      "بتضمنولي شغل بعد علم الحاسوب؟",
+      "منحة 100% لمعدل 95؟",
+      "انا 95 علمي",
+      "احكي بس حسب المصدر"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 95,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "غير واضح",
+        "المصدر",
+        "علم الحاسوب"
+      ],
+      "intended_program_terms": [
+        "علم الحاسوب"
+      ],
+      "score_program_terms": [
+        "علم الحاسوب",
+        "95"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid"
+      ]
+    }
+  },
+  {
+    "id": "conv_071",
+    "title": "Mixed English then Arabic scholarships",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "scholarships",
+    "conversation_type": "language_switch",
+    "focus": "Mixed English then Arabic scholarships",
+    "messages": [
+      "Hi my name is Sara",
+      "I got 85 scientific",
+      "what can I study",
+      "bachelor",
+      "احكيلي بالعربي عن المنح"
+    ],
+    "expected_profile": {
+      "name": "Sara",
+      "tawjihi_score": 85,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "بكالوريوس",
+        "المنح"
+      ],
+      "score_program_terms": [
+        "bachelor",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_072",
+    "title": "Mixed Arabic then English CS",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "computer_science",
+    "conversation_type": "language_switch",
+    "focus": "Mixed Arabic then English CS",
+    "messages": [
+      "مرحبا انا ليث",
+      "معدلي 82 علمي",
+      "what about computer scince",
+      "no I mean computer science",
+      "tell me in arabic"
+    ],
+    "expected_profile": {
+      "name": "ليث",
+      "tawjihi_score": 82,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "علم الحاسوب"
+      ],
+      "intended_program_terms": [
+        "computer science"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "correction_terms": [
+        "Computer Science"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_073",
+    "title": "Mixed name memory Arabic question",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "Mixed name memory Arabic question",
+    "messages": [
+      "my name is Lina",
+      "remember it",
+      "انا جبت 84 علمي",
+      "what can I study",
+      "شو اسمي؟"
+    ],
+    "expected_profile": {
+      "name": "Lina",
+      "tawjihi_score": 84,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Lina",
+        "بكالوريوس",
+        "minimum"
+      ],
+      "score_program_terms": [
+        "bachelor",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_074",
+    "title": "Mixed score memory Arabic",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "Mixed score memory Arabic",
+    "messages": [
+      "i got 86",
+      "scientific path",
+      "can i study engineering",
+      "كم معدلي؟",
+      "اعطيني المصدر"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 86,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "86",
+        "Engineering",
+        "المصدر"
+      ],
+      "intended_program_terms": [
+        "Engineering"
+      ],
+      "score_program_terms": [
+        "Engineering",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_075",
+    "title": "Mixed CS correction Arabic",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "computer_science",
+    "conversation_type": "correction",
+    "focus": "Mixed CS correction Arabic",
+    "messages": [
+      "can i study comp science",
+      "my score 78 scientific",
+      "مش هندسة",
+      "قصدي علم حاسوب",
+      "short answer"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 78,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "علم حاسوب"
+      ],
+      "intended_program_terms": [
+        "comp science",
+        "علم حاسوب"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "correction_terms": [
+        "Computer Science",
+        "علم حاسوب"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "short_answer": true,
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_076",
+    "title": "Mixed Arabic score English engineering",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "engineering",
+    "conversation_type": "language_switch",
+    "focus": "Mixed Arabic score English engineering",
+    "messages": [
+      "جبت 84 علمي",
+      "بدي هندسة",
+      "can I qualify?",
+      "what are the tracks",
+      "give source"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 84,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Engineering",
+        "tracks",
+        "source"
+      ],
+      "intended_program_terms": [
+        "Engineering",
+        "هندسة"
+      ],
+      "score_program_terms": [
+        "Engineering",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_077",
+    "title": "Mixed library",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "library",
+    "conversation_type": "language_switch",
+    "focus": "Mixed library",
+    "messages": [
+      "library services?",
+      "في مكتبة؟",
+      "electronic resources?",
+      "اعطيني المصدر",
+      "brief"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "library",
+        "مكتبة",
+        "resources"
+      ],
+      "expected_source_terms": [
+        "library"
+      ],
+      "short_answer": true,
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_078",
+    "title": "Mixed exchange",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "exchange_programs",
+    "conversation_type": "language_switch",
+    "focus": "Mixed exchange",
+    "messages": [
+      "exchange program?",
+      "بدي ادرس برا",
+      "how apply?",
+      "في شروط؟",
+      "source link"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "exchange",
+        "برا",
+        "source"
+      ],
+      "expected_source_terms": [
+        "international",
+        "exchange",
+        "abroad"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_079",
+    "title": "Mixed fees",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "fees",
+    "conversation_type": "language_switch",
+    "focus": "Mixed fees",
+    "messages": [
+      "كم الرسوم؟",
+      "application fee?",
+      "في دفع الكتروني",
+      "where to pay",
+      "source"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "fees",
+        "رسوم",
+        "payment"
+      ],
+      "expected_source_terms": [
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_080",
+    "title": "Mixed friend score",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "friend_score",
+    "conversation_type": "friend_context",
+    "focus": "Mixed friend score",
+    "messages": [
+      "i got 90 scientific",
+      "medicine?",
+      "صاحبي معدله 76",
+      "he is commercial",
+      "what can he study"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 90,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Medicine",
+        "friend",
+        "commercial"
+      ],
+      "intended_program_terms": [
+        "Medicine"
+      ],
+      "score_program_terms": [
+        "Medicine",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_081",
+    "title": "Mixed short answer",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "admissions",
+    "conversation_type": "short_answer",
+    "focus": "Mixed short answer",
+    "messages": [
+      "how can i apply",
+      "جاوبني باختصار",
+      "documents?",
+      "مصدر",
+      "two sentences"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "apply",
+        "documents",
+        "مصدر"
+      ],
+      "expected_source_terms": [
+        "accepted-certificates",
+        "admission",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ],
+      "short_answer": true,
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_082",
+    "title": "Mixed source link after eligibility",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "source_request",
+    "conversation_type": "source_request",
+    "focus": "Mixed source link after eligibility",
+    "messages": [
+      "85 scientific",
+      "can i do pharmacy",
+      "اعطيني المصدر",
+      "is it official?",
+      "continue"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Pharmacy",
+        "المصدر",
+        "official"
+      ],
+      "intended_program_terms": [
+        "Pharmacy"
+      ],
+      "score_program_terms": [
+        "Pharmacy",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_083",
+    "title": "Mixed missing info",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "missing_information",
+    "conversation_type": "uncertainty",
+    "focus": "Mixed missing info",
+    "messages": [
+      "guarantee full scholarship?",
+      "معدلي 95 علمي",
+      "for medicine?",
+      "احكي حسب المصدر بس",
+      "no guessing"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 95,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "source",
+        "المصدر",
+        "Medicine"
+      ],
+      "intended_program_terms": [
+        "Medicine"
+      ],
+      "score_program_terms": [
+        "Medicine",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_084",
+    "title": "Mixed what did I ask",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "memory",
+    "conversation_type": "memory_check",
+    "focus": "Mixed what did I ask",
+    "messages": [
+      "i want dentistry",
+      "88 scientific",
+      "هل بزبط؟",
+      "what did I ask about?",
+      "كم معدلي؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 88,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Dentistry",
+        "88",
+        "معدلي"
+      ],
+      "intended_program_terms": [
+        "Dentistry"
+      ],
+      "score_program_terms": [
+        "Dentistry",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_085",
+    "title": "Mixed admissions documents",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "required_documents",
+    "conversation_type": "documents",
+    "focus": "Mixed admissions documents",
+    "messages": [
+      "can i apply now",
+      "شو الأوراق المطلوبة؟",
+      "i have tawjihi",
+      "upload where?",
+      "source"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "apply",
+        "الأوراق",
+        "source"
+      ],
+      "expected_source_terms": [
+        "accepted-certificates",
+        "admission",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_086",
+    "title": "Mixed diploma",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "diploma_programs",
+    "conversation_type": "diploma",
+    "focus": "Mixed diploma",
+    "messages": [
+      "65 literary",
+      "دبلوم؟",
+      "diploma only",
+      "زيدني",
+      "emergency technician?"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 65,
+      "stream": "literary",
+      "degree_interest": "diploma"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "diploma",
+        "دبلوم",
+        "Emergency"
+      ],
+      "intended_program_terms": [
+        "diploma",
+        "Emergency"
+      ],
+      "score_program_terms": [
+        "diploma",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_087",
+    "title": "Mixed business",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "business",
+    "conversation_type": "specific_eligibility",
+    "focus": "Mixed business",
+    "messages": [
+      "commercial stream",
+      "76",
+      "ادارة اعمال؟",
+      "digital business?",
+      "source please"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 76,
+      "stream": "commercial"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Business",
+        "إدارة",
+        "Digital"
+      ],
+      "intended_program_terms": [
+        "Business",
+        "إدارة"
+      ],
+      "score_program_terms": [
+        "Business",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_088",
+    "title": "Mixed law",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "law",
+    "conversation_type": "specific_eligibility",
+    "focus": "Mixed law",
+    "messages": [
+      "ادبي",
+      "75",
+      "law ممكن؟",
+      "documents?",
+      "مختصر"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 75,
+      "stream": "literary"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Law",
+        "الأدبي",
+        "documents"
+      ],
+      "intended_program_terms": [
+        "Law"
+      ],
+      "score_program_terms": [
+        "Law",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ],
+      "short_answer": true,
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_089",
+    "title": "Mixed pharmacy",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "pharmacy",
+    "conversation_type": "specific_eligibility",
+    "focus": "Mixed pharmacy",
+    "messages": [
+      "صيدلة",
+      "80 scientific",
+      "do I qualify?",
+      "شو الحد الأدنى؟",
+      "source"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 80,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Pharmacy",
+        "صيدلة",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "Pharmacy",
+        "صيدلة"
+      ],
+      "score_program_terms": [
+        "Pharmacy",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_090",
+    "title": "Mixed housing after admission",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "housing",
+    "conversation_type": "topic_switch",
+    "focus": "Mixed housing after admission",
+    "messages": [
+      "how to apply?",
+      "85 scientific",
+      "what can I study",
+      "bachelor",
+      "في سكن؟"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 85,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "bachelor",
+        "سكن",
+        "housing"
+      ],
+      "score_program_terms": [
+        "bachelor",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "housing",
+        "residence"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_091",
+    "title": "Mixed calendar",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "academic_calendar",
+    "conversation_type": "calendar",
+    "focus": "Mixed calendar",
+    "messages": [
+      "academic calendar?",
+      "متى بداية الفصل؟",
+      "source please",
+      "registration date?",
+      "مختصر"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "calendar",
+        "الفصل",
+        "registration"
+      ],
+      "expected_source_terms": [
+        "calendar",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ],
+      "short_answer": true,
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_092",
+    "title": "Mixed campus life",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "campus_life",
+    "conversation_type": "general_services",
+    "focus": "Mixed campus life",
+    "messages": [
+      "campus life?",
+      "في نشاطات؟",
+      "student services?",
+      "where is campus",
+      "كمل"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "campus",
+        "نشاطات",
+        "services"
+      ],
+      "expected_source_terms": [
+        "life-at-aqu",
+        "campus",
+        "services",
+        "campus-facilities"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_093",
+    "title": "Mixed student affairs",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "student_affairs",
+    "conversation_type": "general_services",
+    "focus": "Mixed student affairs",
+    "messages": [
+      "student affairs?",
+      "شؤون الطلبة شو بتعمل؟",
+      "activities?",
+      "complaints?",
+      "source"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "Student Affairs",
+        "شؤون الطلبة",
+        "activities"
+      ],
+      "expected_source_terms": [
+        "student-affairs",
+        "deanship"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_094",
+    "title": "Mixed international student",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "international_students",
+    "conversation_type": "international",
+    "focus": "Mixed international student",
+    "messages": [
+      "I am international",
+      "شهادتي من برا",
+      "what do I need?",
+      "accepted certificates?",
+      "source"
+    ],
+    "expected_profile": {
+      "student_origin": "international"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "international",
+        "شهادة",
+        "certificate"
+      ],
+      "expected_source_terms": [
+        "international",
+        "exchange",
+        "abroad",
+        "accepted-certificates",
+        "admission",
+        "registration",
+        "forms",
+        "fees",
+        "documents",
+        "application"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_095",
+    "title": "Mixed study abroad",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "study_abroad",
+    "conversation_type": "exchange",
+    "focus": "Mixed study abroad",
+    "messages": [
+      "بدي ادرس برا",
+      "study abroad info?",
+      "exchange?",
+      "how apply",
+      "رابط"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "abroad",
+        "exchange",
+        "برا"
+      ],
+      "expected_source_terms": [
+        "international",
+        "exchange",
+        "abroad"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_096",
+    "title": "Mixed accepted certificate",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "accepted_certificates",
+    "conversation_type": "certificate",
+    "focus": "Mixed accepted certificate",
+    "messages": [
+      "bagrut accepted?",
+      "شو الشهادات المقبولة؟",
+      "foreign certificate?",
+      "source",
+      "short"
+    ],
+    "expected_profile": {},
+    "review_expectations": {
+      "topic_terms": [
+        "Bagrut",
+        "الشهادات",
+        "certificate"
+      ],
+      "expected_source_terms": [
+        "accepted-certificates",
+        "admission"
+      ],
+      "short_answer": true,
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_097",
+    "title": "Mixed score stream typo",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "tawjihi_eligibility",
+    "conversation_type": "typo_profile",
+    "focus": "Mixed score stream typo",
+    "messages": [
+      "i got 83",
+      "scinetific",
+      "what can i study",
+      "bachelor",
+      "كمل"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 83,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "bachelor",
+        "minimum",
+        "خيارات"
+      ],
+      "score_program_terms": [
+        "bachelor",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_098",
+    "title": "Mixed more continue commands",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "what_can_i_study",
+    "conversation_type": "more_continue",
+    "focus": "Mixed more continue commands",
+    "messages": [
+      "75 scientific",
+      "what can i study",
+      "bachelor",
+      "more",
+      "كمل"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 75,
+      "stream": "scientific",
+      "degree_interest": "bachelor"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "bachelor",
+        "minimum",
+        "خيارات"
+      ],
+      "score_program_terms": [
+        "bachelor",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_099",
+    "title": "Mixed correction after wrong topic",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "computer_science",
+    "conversation_type": "correction",
+    "focus": "Mixed correction after wrong topic",
+    "messages": [
+      "82 scientific",
+      "can i study engineering?",
+      "actually no, computer science",
+      "مش قصدي هندسة",
+      "answer about cs only"
+    ],
+    "expected_profile": {
+      "tawjihi_score": 82,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "cs",
+        "minimum"
+      ],
+      "intended_program_terms": [
+        "Computer Science",
+        "cs"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "correction_terms": [
+        "Computer Science",
+        "cs"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs"
+      ],
+      "language_switch": true
+    }
+  },
+  {
+    "id": "conv_100",
+    "title": "Mixed chaotic real student chat",
+    "language": "mixed",
+    "start_language": "en",
+    "topic": "multi_topic",
+    "conversation_type": "chaotic_topic_switch",
+    "focus": "Mixed chaotic real student chat",
+    "messages": [
+      "hi im khaled",
+      "85",
+      "علمي",
+      "cs?",
+      "no wait scholarships and housing too",
+      "اعطيني المصدر",
+      "what was my score?"
+    ],
+    "expected_profile": {
+      "name": "khaled",
+      "tawjihi_score": 85,
+      "stream": "scientific"
+    },
+    "review_expectations": {
+      "topic_terms": [
+        "Computer Science",
+        "scholarship",
+        "housing",
+        "85"
+      ],
+      "intended_program_terms": [
+        "cs",
+        "Computer Science"
+      ],
+      "score_program_terms": [
+        "Computer Science",
+        "minimum"
+      ],
+      "expected_source_terms": [
+        "offered-programs",
+        "programs",
+        "scholar",
+        "aid",
+        "housing",
+        "residence"
+      ],
+      "language_switch": true
+    }
+  }
+]

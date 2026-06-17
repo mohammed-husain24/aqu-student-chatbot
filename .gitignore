@@ -1,0 +1,36 @@
+# Secrets
+code.env
+.env
+*.env
+*.env.local
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.codex/
+.agents/
+
+# Runtime outputs
+*.log
+logs/
+.cache/
+.cache/index/
+.cache/sessions/
+data/sessions/
+instance/
+
+# Build outputs
+node_modules/
+dist/
+build/

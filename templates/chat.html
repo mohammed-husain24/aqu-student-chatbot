@@ -1,71 +1,64 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="{{ ui.lang }}" dir="{{ ui.dir }}" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Al-Quds University Chatbot</title>
+  <title>{{ ui.page_title }}</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
-
-<body>
-  <!-- TOPBAR -->
+<body data-sources-label="{{ ui.sources }}" data-confidence-label="{{ ui.confidence }}">
   <header class="topbar">
-    <div class="container bar">
-
-      <!-- left: logo + title -->
-      <div class="brand">
+    <div class="container topbar-inner">
+      <div class="brand-lockup">
         <div class="logos">
-          <!-- Dark logo (for light theme) -->
-          <img class="logo logo-dark" src="{{ url_for('static', filename='images/alquds-logo.png') }}" alt="Al-Quds University Logo">
-          <!-- White logo (for dark theme) -->
-          <img class="logo logo-light" src="{{ url_for('static', filename='images/alquds-logo-white.png') }}" alt="Al-Quds University Logo White">
+          <img class="logo logo-dark" src="{{ url_for('static', filename='images/alquds-logo.png') }}" alt="{{ ui.uni_title }}">
+          <img class="logo logo-light" src="{{ url_for('static', filename='images/alquds-logo-white.png') }}" alt="{{ ui.uni_title }}">
         </div>
-
-        <div class="title">
-          <div class="uni">Al-Quds University</div>
-          <div class="app">Student Assistant</div>
+        <div class="brand-copy">
+          <div class="uni">{{ ui.uni_title }}</div>
+          <div class="assistant">{{ ui.assistant_name }} | {{ ui.assistant_subtitle }}</div>
         </div>
       </div>
 
-      <!-- center title (desktop) -->
-      <div class="centered-title">
-        <div class="uni">Al-Quds University</div>
-        <div class="app">Student Assistant</div>
-      </div>
-
-      <!-- right: theme toggle -->
-      <button id="themeToggle" class="theme-btn" type="button" title="Toggle theme">🌓</button>
+      <button id="themeToggle" class="theme-btn" type="button">Theme</button>
     </div>
   </header>
 
-  <!-- MAIN -->
-  <main class="container main">
+  <main class="container layout">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <span class="hero-badge">{{ ui.intro_badge }}</span>
+        <h1>{{ ui.assistant_name }}</h1>
+        <p>{{ ui.intro_text }}</p>
+      </div>
+      <div class="hero-note">
+        <div class="welcome-line">“Ilya” means Jerusalem in an old language.</div>
+        <div class="welcome-line">إيلياء هو اسم قديم للقدس.</div>
+      </div>
+    </section>
 
-    <!-- Quick chips -->
     <div id="quickChips" class="chips">
-      <button type="button" data-q="How can I apply for admission?">Admissions</button>
-      <button type="button" data-q="Are there scholarships?">Scholarships</button>
-      <button type="button" data-q="Tell me about university housing.">Housing</button>
-      <button type="button" data-q="List the faculties at Al-Quds University.">Faculties</button>
+      {% for chip in ui.quick_chips %}
+        <button type="button" data-q="{{ chip.question }}">{{ chip.label }}</button>
+      {% endfor %}
     </div>
 
-    <!-- Chat -->
-    <section id="chat" class="chat">
-      {% for turn in history %}
-        <div class="row user">
-          <div class="avatar user">U</div>
-          <div class="bubble user">{{ turn.q }}</div>
-        </div>
-
-        <div class="row bot">
-          <div class="avatar bot">AQ</div>
-          <div class="bubble bot">
-            {{ turn.a }}
-            {% if turn.sources and turn.sources|length > 0 %}
+    <section id="chat" class="chat-shell" aria-live="polite">
+      {% for turn in turns %}
+        <div class="row {{ turn.role }}">
+          <div class="avatar {{ turn.role }}">{{ 'IY' if turn.role == 'assistant' else 'U' }}</div>
+          <div class="bubble {{ turn.role }}">
+            <div class="message-text">{{ turn.text }}</div>
+            {% if turn.role == 'assistant' and turn.confidence %}
+              <div class="meta-row">
+                <span class="confidence-pill {{ turn.confidence }}">{{ ui.confidence }}: {{ turn.confidence }}</span>
+              </div>
+            {% endif %}
+            {% if turn.role == 'assistant' and turn.sources %}
               <div class="sources">
-                Sources:
-                {% for s in turn.sources %}
-                  <a href="{{ s.href }}" target="_blank" rel="noopener">{{ s.label }}</a>{% if not loop.last %} • {% endif %}
+                <span class="sources-label">{{ ui.sources }}:</span>
+                {% for source in turn.sources %}
+                  <a href="{{ source.href }}" target="_blank" rel="noopener">{{ source.label }}</a>{% if not loop.last %}<span class="sep">•</span>{% endif %}
                 {% endfor %}
               </div>
             {% endif %}
@@ -74,25 +67,18 @@
       {% endfor %}
     </section>
 
-    <!-- Input dock (this matches your CSS .dock/.send) -->
     <form id="askForm" method="post" action="/" class="dock">
-      <textarea id="q" name="question" rows="1" placeholder="Type your question..."></textarea>
-      <button id="sendBtn" type="submit" class="send">Ask</button>
+      <textarea id="q" name="question" rows="1" placeholder="{{ ui.placeholder }}"></textarea>
+      <button id="sendBtn" type="submit" class="send">{{ ui.send }}</button>
     </form>
 
-    <!-- Reset -->
-    <form method="post" action="/reset">
-      <button type="submit" class="reset-btn">Reset chat</button>
+    <form method="post" action="/reset" class="reset-form">
+      <button type="submit" class="reset-btn">{{ ui.reset }}</button>
     </form>
 
-    <!-- Footer (optional, matches your CSS) -->
-    <div class="footer">
-      <div class="fwrap">
-        <div class="fine">Powered by RAG + Groq (optional). Answers are grounded in university sources.</div>
-        <div class="fine">© Al-Quds University Chatbot</div>
-      </div>
-    </div>
-
+    <footer class="footer">
+      <div class="footer-line">{{ ui.footer }}</div>
+    </footer>
   </main>
 
   <script src="{{ url_for('static', filename='app.js') }}"></script>
